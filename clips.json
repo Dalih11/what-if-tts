@@ -1,192 +1,32 @@
 {
  "clips": [
   {
-   "id": "a1",
+   "id": "s1",
    "text": "Why did 856 exposures make one man's blood fight 19 venoms in mice?"
   },
   {
-   "id": "a2",
-   "text": "Because the shared weak spots mattered. His immune system learned parts of neurotoxins that many elapid snakes share, and scientists later found antibodies that could use those shared weak spots in mice."
+   "id": "s2",
+   "text": "He survived the history, but it nearly killed him first."
   },
   {
-   "id": "a3",
-   "text": "One man. One sample. Nineteen tests."
+   "id": "s3",
+   "text": "In two thousand one, two cobra bites put him in a coma for four days."
   },
   {
-   "id": "a4",
-   "text": "Picture the sample before the science. A pale vial on a bench looks harmless, but the history behind it is not a trick, not a dare, and not a method anyone should copy. The vial is evidence now, not a trophy, and the story treats it that way from the first minute."
+   "id": "s4",
+   "text": "Years later, scientists asked for the safe part: a blood sample."
   },
   {
-   "id": "a5",
-   "text": "The man is Tim Friede of Wisconsin. Over about eighteen years, his documented exposures reached eight hundred fifty-six, and that total is the first number to handle carefully. Wisconsin matters only as a place on the record; the science begins when the sample can be tested without risking the man again."
+   "id": "s5",
+   "text": "His last bite was in twenty eighteen, and the sample kept travelling."
   },
   {
-   "id": "a6",
-   "text": "In two thousand one, two cobra bites put him in a coma for four days. That is the warning inside the wonder: the clock in this story was breathing, and it nearly ran out."
+   "id": "s6",
+   "text": "Why did 856 exposures make one man's blood fight 19 venoms in mice?"
   },
   {
-   "id": "a7",
-   "text": "So the sample begins with a refusal. Do not copy the danger. Follow the blood into the lab, where the only useful question is what his immune system learned. The lab door is the boundary between a dangerous biography and a testable claim."
-  },
-  {
-   "id": "b1",
-   "text": "Chapter one: the long training. The record spans about eighteen years, long enough for an immune system to meet many related toxins and keep answering them."
-  },
-  {
-   "id": "b2",
-   "text": "Reports separate the wider total from the bites. More than two hundred deliberate bites are reported, while eight hundred fifty-six counts documented self-immunizations in total, not bites alone."
-  },
-  {
-   "id": "b3",
-   "text": "Say it plainly: eight hundred fifty-six is not eight hundred fifty-six bites. Counts vary by source, so the honest phrase is documented exposures, not bites alone, with bites reported separately."
-  },
-  {
-   "id": "b4",
-   "text": "The last bite was in twenty eighteen. After that, the useful part changed address: scientists could study blood in controlled laboratories instead of asking a body to survive another lesson. That distance is what lets other scientists argue with the result instead of merely admiring the survivor."
-  },
-  {
-   "id": "b5",
-   "text": "That change matters ethically and scientifically. A blood sample can be measured, repeated, challenged and checked by other teams. A survival story alone cannot carry a treatment claim. It also lets a negative result stay negative, which is how a claim earns trust instead of borrowing drama."
-  },
-  {
-   "id": "b6",
-   "text": "Researchers warn people not to copy this. Venom is dangerous, and any real snakebite belongs in emergency care immediately, not in a home experiment or a comment-section dare."
-  },
-  {
-   "id": "b7",
-   "text": "So the training years explain the raw material, not the result. The result begins when scientists ask which antibodies in that blood can recognise more than one venom."
-  },
-  {
-   "id": "b8",
-   "text": "One sample can hold many answers. The trick is finding the few that keep working when the snake, the toxin and the test all change."
-  },
-  {
-   "id": "c1",
-   "text": "Chapter two: the shared lock. Elapid venoms carry neurotoxins that can interfere with nerve signals, and breathing is one of the systems that cannot wait."
-  },
-  {
-   "id": "c2",
-   "text": "Traditional antivenoms often begin with animals immunized against particular venoms. That can work, but species differences make broad coverage hard, especially where many snakes share the same landscape. A broad treatment would be precious where the nearest hospital may be far and the snake is never identified."
-  },
-  {
-   "id": "c3",
-   "text": "Friede's blood offered a different starting point. A human immune system had already met related toxins for years, so its antibodies might ignore the differences and keep the shared parts."
-  },
-  {
-   "id": "c4",
-   "text": "The key phrase is conserved parts. Some sections of these neurotoxins stay similar across species, so an antibody that grips those sections can recognise cousins, not just one snake."
-  },
-  {
-   "id": "c5",
-   "text": "That is why the sample travelled well. The target was not a single bite, a single snake, or a single dramatic night. The target was a family resemblance written into toxins. The sample did not need every toxin to be identical. It needed enough shared structure for recognition to survive the differences."
-  },
-  {
-   "id": "c6",
-   "text": "But resemblance is not sameness. A shared part can open the door to testing, while dose, timing, species and patient condition still decide what happens in a real emergency."
-  },
-  {
-   "id": "c7",
-   "text": "The scientists therefore isolated broadly neutralizing human antibodies. Broadly is the claim to test, neutralizing is the job to prove, and human is the source that made the sample unusual."
-  },
-  {
-   "id": "c8",
-   "text": "A lock metaphor can mislead if it sounds too easy. The next chapter is where the sample stops being a metaphor and starts facing venoms one by one."
-  },
-  {
-   "id": "d1",
-   "text": "Chapter three: nineteen tests. In the Cell paper, the team combined two broadly neutralizing human antibodies with a drug called varespladib, then challenged the cocktail in mice."
-  },
-  {
-   "id": "d2",
-   "text": "The venoms came from nineteen elapid species. That list matters because elapids are the family in this result, and the claim must stay inside that fence."
-  },
-  {
-   "id": "d3",
-   "text": "Two antibodies did the recognising, and varespladib added another line of defence. The cocktail was the tested unit, so the sample alone should not steal the whole result."
-  },
-  {
-   "id": "d4",
-   "text": "Protection in mice is a strong laboratory signal, not a bedside promise. Mice let scientists compare venoms under controlled conditions, but human bodies, delays and hospitals change the test. That is why the mouse score should excite scientists without being sold to patients as a finished medicine."
-  },
-  {
-   "id": "d5",
-   "text": "The score was full protection for thirteen venoms and partial protection for six, in mice only. Partial is not failure, but partial is not complete, and the wording must keep both truths."
-  },
-  {
-   "id": "d6",
-   "text": "That split is the honest headline. Nineteen venoms failed to have the last word in mice, yet six still found room to push back against the cocktail."
-  },
-  {
-   "id": "d7",
-   "text": "Independent commentators treated the work as promising because broad coverage is the hard problem. Promising means the door opened wider; it does not mean a clinic can use it tomorrow. The distance between those two sentences is where responsible science reporting has to live."
-  },
-  {
-   "id": "d8",
-   "text": "The sample had crossed from story to measurement. Now it had to face the harder journey: every limit that mice cannot remove."
-  },
-  {
-   "id": "e1",
-   "text": "Chapter four: what it cannot do. The first fence is family. Elapids only means vipers are outside this result, however tempting a universal headline would sound."
-  },
-  {
-   "id": "e2",
-   "text": "Say elapids only every time. Cobras, mambas, taipans, kraits and coral snakes belong to the tested family frame; a viper bite is a different problem with different toxins."
-  },
-  {
-   "id": "e3",
-   "text": "The second fence is species of patient. Mice only means no person has been protected by this cocktail in the reported result, and human use remains years away."
-  },
-  {
-   "id": "e4",
-   "text": "More testing would have to come first: safety, dose, timing, manufacturing and trials that can fail. A beautiful mechanism still has to survive every ordinary step between paper and patient. Each step can narrow the claim, delay it, or end it, and none of those outcomes would erase the laboratory signal."
-  },
-  {
-   "id": "e5",
-   "text": "The need is real, and the numbers are estimates. Reporting around the paper cites up to two point seven million bites and about one hundred twenty thousand deaths a year. Estimates can guide urgency while still hiding local gaps, missed cases and places where records never reach a hospital."
-  },
-  {
-   "id": "e6",
-   "text": "Those estimates explain urgency, not permission. If a snake bites someone, emergency care comes first, because antivenom decisions belong to clinicians who can see the patient and the clock."
-  },
-  {
-   "id": "e7",
-   "text": "The sample also cannot rewrite the past. Friede's coma remains part of the evidence: the same history that trained antibodies nearly ended the life carrying them."
-  },
-  {
-   "id": "e8",
-   "text": "So the limits are not footnotes. They are the rails that keep a remarkable result from becoming a dangerous myth, and they point to the only safe ending."
-  },
-  {
-   "id": "f1",
-   "text": "Chapter five: one sample. Back at the bench, the vial looks ordinary again, but now it carries a map: shared parts, two antibodies, one drug and nineteen mouse tests."
-  },
-  {
-   "id": "f2",
-   "text": "The map is narrow and valuable. Narrow, because elapids and mice fence the claim. Valuable, because broad recognition is exactly what antivenom science has struggled to build. That combination is rare enough to study carefully and limited enough to describe honestly in the same breath."
-  },
-  {
-   "id": "f3",
-   "text": "If the work survives later tests, the future could hold broader protection for places where many elapids overlap. That future is years away, and later tests still get their vote."
-  },
-  {
-   "id": "f4",
-   "text": "Picture your own blood in that rack. Not as a dare, not as a recipe, but as a question: what could one sample teach if scientists could read it safely? The safe version of the question belongs in a laboratory, with consent, controls and people trained to stop when the data say stop."
-  },
-  {
-   "id": "f5",
-   "text": "The proof is a coma survived, a count handled carefully, conserved parts recognised, thirteen full protections and six partial ones in mice. Every clue needs its boundary attached."
-  },
-  {
-   "id": "f6",
-   "text": "If one blood sample could help strangers far away, would you give it, or would you keep your blood out of the experiment? Tell us what you'd choose."
-  },
-  {
-   "id": "f7",
-   "text": "Science note, plainly. Eight hundred fifty-six counts documented exposures in total, not bites alone. The cocktail protected mice against elapid venoms only, fully for thirteen and partially for six. Human use is years away. Snakebite means emergency care immediately. No method is described here."
-  },
-  {
-   "id": "f8",
-   "text": "My sources: Glanville and colleagues in Cell; MedicalXpress and HealthDay reporting on the paper; Centivax and Columbia University team reporting; and Nicholas Casewell's independent comment. The sample travelled. The danger stays refused."
+   "id": "s7",
+   "text": "His antibodies found the shared weak spots, then a cocktail faced nineteen venoms in mice. Tap the video link under my name."
   }
  ]
 }
