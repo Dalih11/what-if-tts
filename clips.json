@@ -1,192 +1,32 @@
 {
  "clips": [
   {
-   "id": "a1",
+   "id": "s1",
    "text": "Minus eighteen. Thirty minutes to frostbite. Two and a half hours locked inside."
   },
   {
-   "id": "a2",
-   "text": "Why did the silence become more dangerous than the shivering? Because the furnace had stopped."
+   "id": "s2",
+   "text": "You press the inside release. It will not move."
   },
   {
-   "id": "a3",
-   "text": "One door. Three clocks. One map."
+   "id": "s3",
+   "text": "The cold bites through jeans and a T-shirt, and the shivering turns violent."
   },
   {
-   "id": "a4",
-   "text": "You step in for stock at closing time. The heavy door swings shut behind you, and the room keeps humming as if nothing has changed. Outside, the cafe is emptying and the manager is leaving. Inside, the cold is already taking payment from your skin, your breath and your hands."
+   "id": "s4",
+   "text": "Croissant boxes go over the vent. Breathing tightens. Feeling fades from her thighs and feet."
   },
   {
-   "id": "a5",
-   "text": "You press the inside release. It does not move. Ice has built around the mechanism that was built for exactly this moment, and the one engineered escape becomes part of the trap. The room has not changed. Your options have."
+   "id": "s5",
+   "text": "Then the shivering stops. The room goes quiet, and quiet is the warning."
   },
   {
-   "id": "a6",
-   "text": "In London, a cafe worker in jeans and a T-shirt was found after two and a half hours in a freezer around minus eighteen. She was distressed, breathing restricted, and losing sensation in her thighs and feet. A colleague found her believing she was going to die."
+   "id": "s6",
+   "text": "Why did the silence become more dangerous than the shivering?"
   },
   {
-   "id": "a7",
-   "text": "She had pressed croissant boxes against the cold airflow and kept moving to stay warm. The boxes were not magic, and movement was not a guarantee. They were the first clue that the room was stealing heat through leaks that could be mapped."
-  },
-  {
-   "id": "b1",
-   "text": "Chapter one: the cold in the room. Around minus eighteen in the London case, the air is cold enough to punish exposed skin while the body is still trying to defend its centre. The room looks still. The heat loss is not."
-  },
-  {
-   "id": "b2",
-   "text": "Commercial freezers vary, roughly minus eighteen to minus twenty-nine, so minus eighteen is a reported setpoint, not a promise about every steel box. The number matters because it sets the speed of the race between heat made and heat lost."
-  },
-  {
-   "id": "b3",
-   "text": "At minus eighteen, frostbite can start in as little as thirty minutes on exposed skin. That is a reported lower bound, not a safe window, because airflow, clothing, circulation and contact with cold metal all change the timing."
-  },
-  {
-   "id": "b4",
-   "text": "Frostbite is tissue freezing from the outside in, but the deeper danger is quieter. Long before tissue is lost, the body starts spending heat faster than it can replace it, and the centre begins to cool."
-  },
-  {
-   "id": "b5",
-   "text": "The first defence is vasoconstriction: blood vessels narrow in fingers, toes and skin, keeping warm blood closer to the organs. It protects the centre by abandoning the edges, which is why hands and feet complain first."
-  },
-  {
-   "id": "b6",
-   "text": "That trade has a price. Hands lose skill, feet lose feeling, and simple actions become clumsy exactly when the release, the boxes and the door demand precision. Cold turns small tasks into expensive ones."
-  },
-  {
-   "id": "b7",
-   "text": "The London worker's restricted breathing and fading sensation fit that narrowing world: less blood to the edges, more strain at the centre, and a clock measured in degrees rather than minutes on a wall."
-  },
-  {
-   "id": "b8",
-   "text": "So the room is not simply cold. It is a machine for moving heat out of a body through surfaces, moving air and thin clothing. The next chapter maps where that heat escapes."
-  },
-  {
-   "id": "c1",
-   "text": "Chapter two: the heat-leak map. Picture one body outline inside the steel box. Every chapter from here closes one leak, then redraws the outline with that leak sealed and the remaining leaks still glowing."
-  },
-  {
-   "id": "c2",
-   "text": "Heat leaves by conduction, convection and radiation. In a freezer, the loudest leaks are contact with cold surfaces and moving air that keeps stripping warmth from skin before the body can replace it."
-  },
-  {
-   "id": "c3",
-   "text": "Sit on cold concrete or lean against steel shelving, and conduction pulls heat straight out of you. Steel conducts far better than still air, so contact turns a shelf into a drain and the floor into a cold hand."
-  },
-  {
-   "id": "c4",
-   "text": "Cardboard helps because it traps still air and breaks contact. The croissant boxes over the vent were insulation and a shield: less direct airflow, less heat handed to the room, and one leak partly closed."
-  },
-  {
-   "id": "c5",
-   "text": "The fans are the second leak. Moving air keeps replacing the thin warm layer at your skin, so convection makes the same temperature bite harder than still cold would. The room is cold, and it keeps refreshing the cold."
-  },
-  {
-   "id": "c6",
-   "text": "Clothing is the third leak when it is thin, damp or compressed. Jeans and a T-shirt trap little still air, so the body pays for every exposed surface, every cold breath and every minute without another layer."
-  },
-  {
-   "id": "c7",
-   "text": "Movement can make heat early, but it can also spend energy and stir cold blood back toward the core. That is why the same action changes meaning as the degrees fall: defence first, danger later."
-  },
-  {
-   "id": "c8",
-   "text": "One leak cannot be closed from inside: the jammed release. Until another person opens the door, the map is only a way to buy time, not a way out. The next clock is inside the body."
-  },
-  {
-   "id": "d1",
-   "text": "Chapter three: the falling degrees. Hypothermia begins when core temperature drops below thirty-five degrees, because the body can no longer produce heat as fast as it loses it. The room has not changed. The body has."
-  },
-  {
-   "id": "d2",
-   "text": "From thirty-five down to thirty-two, the mild stage fights back. Shivering turns muscles into furnaces, coordination slips, judgment narrows, and the body begs for more fuel than the room will give."
-  },
-  {
-   "id": "d3",
-   "text": "Shivering feels miserable because it is expensive. It burns energy to defend the core, and that defence is exactly why violent shivering can be a hopeful sign: the furnace is still lit."
-  },
-  {
-   "id": "d4",
-   "text": "Around thirty-two to twenty-eight, the moderate stage changes the sound of the room. Shivering stops, confusion deepens, and the silence means the furnace has failed, not that you adapted to the cold."
-  },
-  {
-   "id": "d5",
-   "text": "Below twenty-eight, the severe stage can bring unconsciousness and failing heart and lung function. These are ranges, not switches, and presentation varies from person to person, which is why symptoms matter beside degrees."
-  },
-  {
-   "id": "d6",
-   "text": "That is the twist inside the title. Frostbite can start in as little as thirty minutes, but the lethal clock is the core sliding through stages while shelves, fans and frost look exactly the same."
-  },
-  {
-   "id": "d7",
-   "text": "The London case ended with hypothermia treatment and release from hospital the same day. That outcome is not a template and not a promise. It is one reported rescue inside a narrow set of conditions."
-  },
-  {
-   "id": "d8",
-   "text": "If the degrees explain the danger, why did another worker survive eight hours locked in the cold? The answer is not toughness. It is the temperature of the room itself."
-  },
-  {
-   "id": "e1",
-   "text": "Chapter four: the other clock. In Cheltenham, a young Subway worker was locked overnight in a chiller a few degrees above zero, from late evening until morning staff arrived and opened the shop."
-  },
-  {
-   "id": "e2",
-   "text": "Eight hours above zero is not eight hours at minus eighteen. The chiller case proves the clock is set by degrees, not by the drama of a locked door or the toughness of the person inside."
-  },
-  {
-   "id": "e3",
-   "text": "That contrast protects the story from a single survival number. Body size, health, movement, insulation and rescue time all move the clock, sometimes by hours, and none of them turn cold into a fair test."
-  },
-  {
-   "id": "e4",
-   "text": "Modelling predicts a healthy man could survive naked at minus twenty for two and a half hours, extended to around fifteen hours with two layers. Models estimate; they do not promise anyone those hours."
-  },
-  {
-   "id": "e5",
-   "text": "The source is blunt: there is no exact information on how long a person can survive in a walk-in freezer. Past cases suggest it could be only a matter of hours, and that uncertainty is part of the danger."
-  },
-  {
-   "id": "e6",
-   "text": "People have died in freezer entrapments. Survival is not the expected outcome, and a rescue story should never be read as permission to treat cold as a test of toughness or a workplace dare."
-  },
-  {
-   "id": "e7",
-   "text": "Inside releases exist because exit routes must open from inside without keys or special knowledge. Ice can still defeat a mechanism, which is why the London release matters more than the door's weight."
-  },
-  {
-   "id": "e8",
-   "text": "So the map has two endings. Degrees decide how fast the body fails; another person decides whether the door opens before the map runs out. The last chapter redraws every leak at once."
-  },
-  {
-   "id": "f1",
-   "text": "Chapter five: the map. Back at the door, the outline is redrawn one last time: contact sealed, airflow blocked, skin covered, movement spent carefully, and the release still frozen."
-  },
-  {
-   "id": "f2",
-   "text": "The heat-leak map is the differentiator. A freezer lock-in is a heat-loss race measured in core degrees, not an oxygen countdown and not a test of toughness. The body is the clock."
-  },
-  {
-   "id": "f3",
-   "text": "Do not quote fixed hours of oxygen. Walk-ins are not perfectly sealed, volumes vary, and in the reported entrapments cold was the immediate threat. The air was never the first problem."
-  },
-  {
-   "id": "f4",
-   "text": "Picture yourself at closing time with the manager gone and the morning crew still hours away. The question is not whether you are brave. It is how many leaks you can close before the degrees fall and the room goes quiet."
-  },
-  {
-   "id": "f5",
-   "text": "The proof is a jammed release, boxes against a vent, frostbite reported in as little as thirty minutes, and shivering that stops when the furnace fails. Every clue needs its boundary attached."
-  },
-  {
-   "id": "f6",
-   "text": "If the door release froze at closing time, would you keep moving to stay warm, or sit still and save your energy? Tell us what you'd choose."
-  },
-  {
-   "id": "f7",
-   "text": "Science note, plainly. Minus eighteen is the London case setpoint; commercial freezers vary. Frostbite in as little as thirty minutes is a reported lower bound, not a safe window. Survival figures are model estimates, and there is no exact survival time. Hypothermia is a medical emergency: call emergency services."
-  },
-  {
-   "id": "f8",
-   "text": "My sources: IOSH Magazine, British Baker and Lexology on the London case; Foodservice Equipment Journal on the chiller contrast; AccessMedicine and UpToDate on hypothermia stages; MedicalXpress on frostbite and modelling; and LibreTexts on heat transfer. The cold wins by leaks."
+   "id": "s7",
+   "text": "The air was never the first problem. The cold was draining heat faster than the body could make it. Tap the video link under my name."
   }
  ]
 }
