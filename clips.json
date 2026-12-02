@@ -1,192 +1,32 @@
 {
  "clips": [
   {
-   "id": "a1",
+   "id": "s1",
    "text": "A tick bite can make a steak turn dangerous six hours later."
   },
   {
-   "id": "a2",
-   "text": "Why did dinner wait six hours? The allergen was a sugar riding on fat."
+   "id": "s2",
+   "text": "Dinner was fine. The person across the table ate the same steak and stayed fine."
   },
   {
-   "id": "a3",
-   "text": "One dinner. One sugar. One slow clock."
+   "id": "s3",
+   "text": "Then, hours later, hives woke you in the dark."
   },
   {
-   "id": "a4",
-   "text": "At dinner, nothing is wrong. The steak tastes like steak, the table is warm, and the person across from you eats the same meal and stays completely fine. If this were ordinary food poisoning, the story would already be over."
+   "id": "s4",
+   "text": "The allergen was a sugar called alpha-gal, and a tick bite had taught your immune system to fear it weeks earlier."
   },
   {
-   "id": "a5",
-   "text": "Then the house goes quiet. Hours after the plates were cleared, hives rise on your skin in the dark, and the meal you finished long ago becomes the prime suspect. The delay is the first clue."
+   "id": "s5",
+   "text": "It arrived late because it rode on fat, and fat takes hours to reach the blood."
   },
   {
-   "id": "a6",
-   "text": "The CDC tells this pattern plainly: a man woke in the middle of the night lightheaded and covered in hives after dinner, was treated for an allergic reaction, and only later connected it to meat. The gap hid the link."
+   "id": "s6",
+   "text": "Not every bite does this, and reactions vary. A severe reaction is an emergency."
   },
   {
-   "id": "a7",
-   "text": "So the suspect is not the last bite. It is the whole evening, plus something that happened weeks earlier outdoors. To solve it, we close the gap one stretch at a time."
-  },
-  {
-   "id": "b1",
-   "text": "Chapter one: the sugar. Most food allergies aim at proteins. This one aims at a sugar called alpha-gal, found in meat from mammals. That single difference explains the menu, and part of the mystery."
-  },
-  {
-   "id": "b2",
-   "text": "Alpha-gal is a sugar humans do not make, while most other mammals do. Beef, pork and lamb carry it. Poultry, fish and seafood do not contain alpha-gal, which is why those meals stay safe in this story."
-  },
-  {
-   "id": "b3",
-   "text": "A sugar alone still cannot explain the wait. Sugar in a drink reaches you fast. This sugar arrives attached to a meal, and the body handles that cargo on a slower road."
-  },
-  {
-   "id": "b4",
-   "text": "Weeks earlier, outdoors, a lone star tick bite can sensitize the immune system to that sugar. In the United States, that tick is the main vector. The bite is the cause, but it is only the first stretch of the gap."
-  },
-  {
-   "id": "b5",
-   "text": "Sensitization usually follows tick exposure over time, and symptoms can take weeks to months to develop after a bite. Not every bite does this. The immune system learns slowly, then waits for dinner."
-  },
-  {
-   "id": "b6",
-   "text": "The learned response uses IgE antibodies, the same alarm class behind many allergies. The alarm is real. What is unusual is the cargo it watches for, and how long that cargo takes to arrive."
-  },
-  {
-   "id": "b7",
-   "text": "That is why the same table can hold two different nights. One immune system never learned the sugar. The other did, and dinner becomes a delayed test it did not know it was taking."
-  },
-  {
-   "id": "b8",
-   "text": "But an alarm explains the reaction, not the timing. If the sugar is already in the meal at seven, why does the body stay quiet until the small hours?"
-  },
-  {
-   "id": "c1",
-   "text": "Chapter two: the fat clock. Researchers think the delay is set by digestion. The sugar that matters rides on fat, and fat does not sprint into the blood. It is packaged first."
-  },
-  {
-   "id": "c2",
-   "text": "After a fatty meal, the gut wraps fat into particles called chylomicrons. Those particles travel through the lymph before reaching the blood in quantity. The route is slow because the cargo is bulky."
-  },
-  {
-   "id": "c3",
-   "text": "Lipid traffic through that route peaks about four hours after a meal. Patient basophils in studies activated three to five hours after a meat challenge. The clock in the body matches the clock on the wall."
-  },
-  {
-   "id": "c4",
-   "text": "In a lab model, only alpha-gal bound to lipids crossed the intestinal layer in a form that could trigger patient cells. Sugar bound to protein did not make the same crossing. The fat was the ferry."
-  },
-  {
-   "id": "c5",
-   "text": "The mechanism is the leading explanation, not settled proof. Later work found alpha-gal on glycoproteins can also activate patient cells, so researchers think the fat route explains the delay while other routes remain under study."
-  },
-  {
-   "id": "c6",
-   "text": "Now the proof by contrast. When alpha-gal arrives intravenously, through the cancer drug cetuximab, reactions are immediate. Same sugar, different road, no six-hour wait. The delay tracks digestion, not the sugar itself."
-  },
-  {
-   "id": "c7",
-   "text": "That contrast is the twist inside the twist. Dinner is slow because the gut is a customs line for fat. A vein skips the line, and the alarm sounds at once."
-  },
-  {
-   "id": "c8",
-   "text": "So the gap closes stretch by stretch: weeks of learning, one ordinary meal, hours of packaging, then an alarm in the dark. What remains is whether the evidence holds at scale."
-  },
-  {
-   "id": "d1",
-   "text": "Chapter three: the evidence. The pattern was first described clinically in two thousand nine, when twenty-four patients reacted three to six hours after beef, pork or lamb. The timing separated it from ordinary food allergy."
-  },
-  {
-   "id": "d2",
-   "text": "The CDC identified more than one hundred ten thousand suspected cases in the United States from twenty ten to twenty twenty-two. Because testing is incomplete, as many as four hundred fifty thousand people may be affected."
-  },
-  {
-   "id": "d3",
-   "text": "Suspected is the honest word. The condition is not nationally notifiable, diagnosis needs history plus a blood test for alpha-gal antibodies, and exact numbers are not known. The scale is large, and still estimated."
-  },
-  {
-   "id": "d4",
-   "text": "The delay evidence lines up from several directions: the lab crossing, the basophil timing, the lipid peak, and the immediate intravenous reactions. No single study carries the whole clock. Together, they point the same way."
-  },
-  {
-   "id": "d5",
-   "text": "Symptoms commonly appear two to six hours after eating food or other exposure to products containing alpha-gal. That is the CDC usual window. It is a pattern to recognise, not a timer anyone can trust."
-  },
-  {
-   "id": "d6",
-   "text": "Reactions can include hives, stomach pain, nausea, swelling, dizziness or difficulty breathing. Severity ranges widely, and it is not predictable from a test number. The same person can react differently to the same food."
-  },
-  {
-   "id": "d7",
-   "text": "There is no cure that switches the allergy off. Management is avoidance of alpha-gal products, guided by a clinician. Mammalian products beyond meat, like dairy, gelatin and some medications, can also trigger reactions in some people."
-  },
-  {
-   "id": "d8",
-   "text": "The evidence explains the mystery, but it also draws a fence around it. The next stretch is everything this story cannot promise."
-  },
-  {
-   "id": "e1",
-   "text": "Chapter four: the limits. Clinical reviews give a wider window, three to eight hours, and reactions vary between exposures. Six hours is the title of the mystery, not a safe window after any meal."
-  },
-  {
-   "id": "e2",
-   "text": "The tick claim is scoped to the United States, where the lone star tick is the main vector. A small number of US cases followed other tick bites, and other ticks are implicated in other countries."
-  },
-  {
-   "id": "e3",
-   "text": "One bite does not guarantee this allergy. Sensitization usually follows tick exposure over time, and many bites lead nowhere near a steakhouse mystery. The story is a risk that can develop, not a fate."
-  },
-  {
-   "id": "e4",
-   "text": "The fat clock is researchers' leading explanation, with supporting evidence. Glycoprotein routes are also under study, so the script of the body may have more than one road. Proposed is the honest word."
-  },
-  {
-   "id": "e5",
-   "text": "A severe reaction can become anaphylaxis, and anaphylaxis is an emergency. This video is an educational story, not medical advice. Anyone with delayed reactions after meat should talk to a doctor or allergist."
-  },
-  {
-   "id": "e6",
-   "text": "This is not an infection, and it is not a protein allergy. The tick does not poison the meat or the person. It teaches the immune system to treat a mammalian sugar as a threat."
-  },
-  {
-   "id": "e7",
-   "text": "December is outside US tick season, so this mystery travels by dinner table, not by trailhead. The season changes the seed, not the mechanism. A winter steak can still meet a summer lesson."
-  },
-  {
-   "id": "e8",
-   "text": "With the fence drawn, the gap can finally be read end to end. One dinner, one sugar, one slow clock, and one question left for you."
-  },
-  {
-   "id": "f1",
-   "text": "Chapter five: the gap. Read the evening again. Weeks earlier, an immune system learned a sugar. At dinner, the sugar arrived quietly on fat. At two in the morning, the alarm finally sounded."
-  },
-  {
-   "id": "f2",
-   "text": "The partner across the table stayed fine because their immune system never learned that sugar. Same steak, same evening, different history. The mystery was never the recipe. It was the passenger."
-  },
-  {
-   "id": "f3",
-   "text": "The passenger rode slowly because fat is packaged, shipped through lymph, and delivered late. That is why a vein reacts in minutes while dinner takes hours. The road sets the clock."
-  },
-  {
-   "id": "f4",
-   "text": "What this story cannot do is diagnose anyone. It cannot say which meal is safe, which bite mattered, or what any one person should eat. Those answers belong to clinicians with a history and a test."
-  },
-  {
-   "id": "f5",
-   "text": "What it can do is name the pattern: a delayed reaction after mammalian meat, hours after the meal, in a person with tick exposure behind them. Naming a pattern is how a mystery becomes a medical conversation."
-  },
-  {
-   "id": "f6",
-   "text": "If a steak dinner woke you up with hives at 2 a.m., would you blame the food — or something that bit you weeks earlier? Tell us what you'd suspect first."
-  },
-  {
-   "id": "f7",
-   "text": "Science note: two to six hours is the CDC usual window; clinical reviews give three to eight hours, and reactions vary, so six hours is never a guaranteed safe window. The one hundred ten thousand figure counts suspected cases, and four hundred fifty thousand is an upper estimate of people who may be affected. The lone star tick is the main US vector. The fat clock is the leading explanation, with glycoprotein routes also under study. This is an educational story, not medical advice."
-  },
-  {
-   "id": "f8",
-   "text": "Sources are listed in the description, from the CDC to the lipid-route studies. The steak was never haunted. It was carrying a sugar on a slow road, and the road took six hours."
+   "id": "s7",
+   "text": "What If a Tick Bite Made You Allergic to Steak? Tap the video link under my name."
   }
  ]
 }
