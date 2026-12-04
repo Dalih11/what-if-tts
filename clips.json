@@ -1,192 +1,32 @@
 {
  "clips": [
   {
-   "id": "a1",
+   "id": "s1",
    "text": "Your cornea breathes through a tear film about three micrometres thick."
   },
   {
-   "id": "a2",
+   "id": "s2",
    "text": "No tears, no film. The surface dries between blinks."
   },
   {
-   "id": "a3",
-   "text": "One blink. Three layers. One clear window."
+   "id": "s3",
+   "text": "Your cornea has no blood vessels, so it breathes through tears spread over its clear front surface."
   },
   {
-   "id": "a4",
-   "text": "Across the table, your partner watches your blinking speed up. Your eyes look dry, then red at the edges. You blink again, harder, and the relief lasts less than a single breath before the sting returns and the room briefly loses its edges."
+   "id": "s4",
+   "text": "Every blink respreads that film, about ten seconds of stability before dry spots begin to open."
   },
   {
-   "id": "a5",
-   "text": "Tears sound like emotion, but basal tears are plumbing. They run all day without sadness, keeping the front window of the eye wet, smooth and defended while you read, drive and look at the people you love, without ever asking for attention."
+   "id": "s5",
+   "text": "Without water, the film breaks early and the lid drags."
   },
   {
-   "id": "a6",
-   "text": "The cornea has no blood vessels, because vessels would cloud the view. So the clear dome borrows oxygen from the air through the film spread over it, a transparent tissue breathing through water."
+   "id": "s6",
+   "text": "Basal tears are plumbing, not emotion. Real dry eye is usually imbalance, not zero tears."
   },
   {
-   "id": "a7",
-   "text": "What happens when the supply stops, but the blinking does not? The motion that spreads protection could become the motion that wears the surface down, one stroke at a time, while the surface keeps score in seconds."
-  },
-  {
-   "id": "b1",
-   "text": "Chapter one: the film. Every blink paints a fresh coat. The lid sweeps down, the film spreads, and light meets a smooth surface again instead of a rough one that would scatter every incoming ray."
-  },
-  {
-   "id": "b2",
-   "text": "The first layer is mucin, a sticky base from goblet cells. It lets water cling to a surface that would rather shed it, so the film coats evenly instead of beading away into useless droplets."
-  },
-  {
-   "id": "b3",
-   "text": "The middle layer is the watery bulk from the lacrimal glands. It carries salts, proteins and oxygen toward the cornea, and washes grit and microbes off the surface before they can settle and multiply on a surface that must stay clear."
-  },
-  {
-   "id": "b4",
-   "text": "The outer layer is oil from glands along the lid edge. It slows evaporation, like a lid on a pot, buying the film its seconds of calm before the air steals the water back."
-  },
-  {
-   "id": "b5",
-   "text": "The whole coat is only micrometres thick, yet it is the eye's first lens. When it roughens, light scatters before the deeper optics can focus it, and the world smears at the surface."
-  },
-  {
-   "id": "b6",
-   "text": "Blinking is the repainting stroke. It spreads the layers, squeezes oil from the lid glands, and pushes old tears toward the drainage points at the inner corner, clearing space for the next coat."
-  },
-  {
-   "id": "b7",
-   "text": "These are basal tears, not crying. Sadness can flood the system, but the quiet supply runs without emotion, all day, every few seconds, whether the day is joyful, boring or completely ordinary."
-  },
-  {
-   "id": "b8",
-   "text": "Remove the watery supply and the other layers lose their partner. Oil cannot seal a coat that is not there. The next question is time: how long can the surface hold before the film breaks?"
-  },
-  {
-   "id": "c1",
-   "text": "Chapter two: ten seconds. A healthy film usually holds about ten seconds after a blink. That small stability window is the clock this whole story runs on, blink after blink."
-  },
-  {
-   "id": "c2",
-   "text": "Break-up time measures the gap from blink to first dry spot. Under ten seconds is abnormal; in severe instability the film can fail in one or two seconds, long before the next blink arrives."
-  },
-  {
-   "id": "c3",
-   "text": "Your blink rate normally beats that clock. Blinking every few seconds repaints before the film fails, which is why the system feels invisible when it works and unbearable when it does not."
-  },
-  {
-   "id": "c4",
-   "text": "Staring changes the race. Reading and screens can slow blinking, stretching the gap while evaporation keeps working. The film thins at the exact moment you ask it to last the longest, while the lid waits too long between strokes."
-  },
-  {
-   "id": "c5",
-   "text": "With no new aqueous tears, each blink spreads less. The coat breaks earlier, dry patches open wider, and the lid crosses a surface with rising friction instead of gliding over a wet lens that should have been renewed seconds earlier."
-  },
-  {
-   "id": "c6",
-   "text": "Across the table, your partner sees the blink rate climb. Faster blinking is compensation, not repair: the stroke still moves, but the paint is missing, so each pass buys less relief than the last."
-  },
-  {
-   "id": "c7",
-   "text": "Then the paradox sharpens. In real dry eye, irritation can trigger reflex watering, yet the surface still starves for a stable film. Wet cheeks do not prove a healthy coat is protecting the cornea."
-  },
-  {
-   "id": "c8",
-   "text": "If the film fails between blinks, the damage is not only dryness. The surface chemistry changes as water leaves, and the next blink lands on inflamed ground that was calm a minute earlier, before the salts began to concentrate."
-  },
-  {
-   "id": "d1",
-   "text": "Chapter three: the surface. A broken film concentrates salts as water leaves. The remaining tears grow harsher, pulling water from surface cells and stressing the very tissue the film was meant to protect."
-  },
-  {
-   "id": "d2",
-   "text": "That hyperosmolar stress inflames the ocular surface. Inflamed cells make poorer mucin, so the next film sticks worse, breaks faster, and stresses the surface again in a tightening cycle that each new blink inherits from the last."
-  },
-  {
-   "id": "d3",
-   "text": "Vision flickers because the first lens is unstable. Blink and the world clears; wait and it smears. The blur is not in the brain. It begins at the wet front surface of the eye."
-  },
-  {
-   "id": "d4",
-   "text": "Friction rises as lubrication fails. The lid, built to glide, begins to drag. Tiny surface injuries make the coat rougher, and roughness breaks the next coat sooner than the one before it."
-  },
-  {
-   "id": "d5",
-   "text": "Defence thins with the film. Tears carry antibacterial proteins and wash particles away; without that rinse, dust and microbes linger on a surface already under stress and less able to repair itself."
-  },
-  {
-   "id": "d6",
-   "text": "Oxygen still arrives from the air, but it needs the film as its doorway. A dry, broken coat is a poorer doorway, while the cornea behind it still cannot grow vessels without clouding sight, so the doorway matters more, not less."
-  },
-  {
-   "id": "d7",
-   "text": "Artificial tears can wet the surface, but a drop is not the living three-layer system. It does not rebuild glands, mucin anchors, or the blink-driven oil seal that keeps the coat stable."
-  },
-  {
-   "id": "d8",
-   "text": "Left severe and untreated, surface damage can deepen toward ulceration. The question stops being comfort. It becomes whether the clear window stays clear enough to see the person across the table."
-  },
-  {
-   "id": "e1",
-   "text": "Chapter four: the limits. This total stop is a thought experiment. Real dry eye is usually imbalance: too little water, too-fast evaporation, or both, not a literal switch flipped to zero overnight."
-  },
-  {
-   "id": "e2",
-   "text": "Losing tear production would not erase sadness. Basal plumbing and emotional crying share glands, but the constant film is maintenance, not a feeling, and feelings do not depend on a wet cornea."
-  },
-  {
-   "id": "e3",
-   "text": "The cornea is not fed by tears alone. Aqueous humour behind it supplies nutrients from inside, while tears handle the open-eye oxygen route and the smooth optical surface that light meets first."
-  },
-  {
-   "id": "e4",
-   "text": "The numbers are ranges, not personal constants. Film thickness estimates vary by method, break-up time varies by test, and blink rate changes with task, wind, screens and the simple act of concentrating on a page, a road, or a face."
-  },
-  {
-   "id": "e5",
-   "text": "Closed lids change the supply. During sleep the surface is sheltered and nearby lid vessels help support it, which is why the open-eye clock, not the sleeping eye, is the dangerous one here."
-  },
-  {
-   "id": "e6",
-   "text": "Severe dryness is not a challenge to endure. Persistent pain, redness, discharge, light sensitivity or vision change belongs with an eye professional, not a comment thread or a staring contest with a screen."
-  },
-  {
-   "id": "e7",
-   "text": "This story gives no treatment plan. It explains a mechanism: a transparent tissue with no vessels depends on a renewable film, and the renewal itself can fail while blinking carries on regardless."
-  },
-  {
-   "id": "e8",
-   "text": "So the blink is both rescue and risk. It repaints the film when supply exists, and it rubs the surface when supply is gone. One motion, two verdicts, decided by water, timing, and the thinness of a coat measured in micrometres."
-  },
-  {
-   "id": "f1",
-   "text": "Chapter five: the meaning. The eye solved transparency by giving up blood vessels at the front. In exchange, it must borrow breath through water, renewed by a blink it cannot skip."
-  },
-  {
-   "id": "f2",
-   "text": "Mucin makes the coat stick. Aqueous tears give it body and cargo. Oil slows its loss. Remove the water, and the architecture collapses into patches that no blink can repaint for long, however fast the lid begins to move."
-  },
-  {
-   "id": "f3",
-   "text": "About ten seconds of stability, renewed every few seconds: that is the margin. Vision rides on a film thinner than a soap bubble's skin, spread by a lid that never asks permission."
-  },
-  {
-   "id": "f4",
-   "text": "Across the table, your partner finally says your eyes look tired. They are not tired. They are unpainted, blinking faster to defend a window that keeps drying between one breath and the next, while the window clouds and clears."
-  },
-  {
-   "id": "f5",
-   "text": "Science note: basal tears are constant maintenance, not emotional crying. Real dry eye is usually imbalance, and the cornea also receives nutrients from aqueous humour behind it, not from tears alone."
-  },
-  {
-   "id": "f6",
-   "text": "Your tears stop for one day, but blinking does not. Do you keep your eyes open and push through — or close them and wait it out? Tell us your call."
-  },
-  {
-   "id": "f7",
-   "text": "The figures here are ranges from tear-film testing, not a diagnosis. Persistent pain, redness, discharge, light sensitivity or vision change needs an eye professional, and sudden vision loss is urgent."
-  },
-  {
-   "id": "f8",
-   "text": "No tears, no film. And the blink that once repainted your window becomes the stroke that wears it dry, blink after blink, until the window itself begins to fail."
+   "id": "s7",
+   "text": "What If Your Eyes Stopped Making Tears? (Why Blinking Would Starve Them). Tap the video link under my name."
   }
  ]
 }
