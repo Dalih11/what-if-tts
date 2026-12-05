@@ -1,192 +1,32 @@
 {
  "clips": [
   {
-   "id": "a1",
+   "id": "s1",
    "text": "In 2019, 51 patients proved one throat ring could trap every burp."
   },
   {
-   "id": "a2",
+   "id": "s2",
    "text": "The air rises. The exit stays shut."
   },
   {
-   "id": "a3",
-   "text": "One swallow. One ring. One trapped bubble."
+   "id": "s3",
+   "text": "Every swallow carries air down, and a normal burp vents it back up."
   },
   {
-   "id": "a4",
-   "text": "Across the table, your partner hears the first gurgle before you say a word. Your soda is still fizzing, your chest feels crowded, and the small release everyone expects simply never arrives. The first sip has barely settled before the pressure starts asking for an exit."
+   "id": "s4",
+   "text": "In R-CPD, the ring opens for food but not backward for air."
   },
   {
-   "id": "a5",
-   "text": "Burping sounds like manners failing, but it is plumbing. Every swallow carries a little air down with saliva and food, and that air needs a way back up before pressure starts telling the whole table. The stomach is not a sealed jar; it is a chamber that expects regular venting."
+   "id": "s5",
+   "text": "So pressure gurgles, bloating builds, and air takes the long way down."
   },
   {
-   "id": "a6",
-   "text": "At the top of the food pipe sits a ring of muscle that stays closed at rest. It opens forward for swallowing, then must open backward for air, two directions handled by one small gate. That ring is small enough to ignore and important enough to run the whole evening."
+   "id": "s6",
+   "text": "Real inability to burp needs clinical assessment, especially with chest pain."
   },
   {
-   "id": "a7",
-   "text": "What if only the backward opening failed? Food would still go down. Air would rise, knock, and wait. The meal would become a pressure story told one swallow at a time."
-  },
-  {
-   "id": "b1",
-   "text": "Chapter one: the reflex. A burp begins lower down, where swallowed bubbles gather into a pocket of gas in the stomach and wait for the body to notice the stretch. Carbonated drinks add gas faster, but ordinary swallowing already supplies the raw material."
-  },
-  {
-   "id": "b2",
-   "text": "The lower gate briefly relaxes, letting that pocket rise into the food pipe. The rising air stretches the wall, and stretch is the signal that tells the upper ring to open. The signal is mechanical: stretch first, opening second, relief third when the system works."
-  },
-  {
-   "id": "b3",
-   "text": "In a normal belch, the upper ring relaxes and air escapes upward in a quick vent. Pressure falls, the chest settles, and dinner continues as if nothing important happened."
-  },
-  {
-   "id": "b4",
-   "text": "The muscle doing that opening is the cricopharyngeus, the main part of the upper esophageal sphincter. It lives contracted, so opening is an active decision, not a passive leak. A muscle that must relax on cue can fail by doing its resting job too well."
-  },
-  {
-   "id": "b5",
-   "text": "Forward swallowing and backward belching use the same gate differently. Food needs the ring to yield downward. Air needs it to yield upward, against the direction meals usually travel."
-  },
-  {
-   "id": "b6",
-   "text": "That is why the failure can hide. You can swallow soup, water and bread without trouble, while the reverse trip quietly stops working and nobody sees the missing motion. That split is the clue: the road down is open while the road up is not."
-  },
-  {
-   "id": "b7",
-   "text": "Doctors call the pattern retrograde cricopharyngeus dysfunction, shortened to R-CPD. The name points backward: retrograde is the direction that fails when the ring will not release air."
-  },
-  {
-   "id": "b8",
-   "text": "The first clue is not pain. It is absence: the bubble arrives, the throat gurgles, and the expected vent never comes, leaving the pressure to find another route."
-  },
-  {
-   "id": "c1",
-   "text": "Chapter two: the locked ring. In R-CPD, the reflex runs until the final step, then the upper ring fails to open even though air is stretching the passage below it. The air has arrived at the right place and still cannot complete the journey."
-  },
-  {
-   "id": "c2",
-   "text": "That trapped air can make loud gurgling sounds in the neck and chest. The noise is air moving and pressing in a tube whose exit has not opened on time."
-  },
-  {
-   "id": "c3",
-   "text": "Pressure spreads downward as more air is swallowed. The abdomen swells, the chest feels full, and a normal meal starts to feel like carrying a balloon you cannot deflate upward. The sensation is pressure, not fullness from food, and the distinction matters."
-  },
-  {
-   "id": "c4",
-   "text": "Trying harder can backfire. Repeated swallowing to force relief may carry more air down, adding to the pocket that already cannot leave by the short route. Relief attempts become part of the problem when the exit is the broken part."
-  },
-  {
-   "id": "c5",
-   "text": "Fizzy drinks make the trap obvious. Carbon dioxide bubbles arrive with every sip, join the swallowed air, and ask the same locked ring for permission it will not give. Soda does not create the disorder; it exposes the missing vent more quickly."
-  },
-  {
-   "id": "c6",
-   "text": "Across the table, your partner stops asking if you are full. The untouched soda, the hand at your chest and the gurgle say the problem is not appetite. It is exit control."
-  },
-  {
-   "id": "c7",
-   "text": "Some people also cannot vomit easily, because vomiting needs the same backward opening. The gate that refuses air may refuse a much stronger reverse signal too. That shared backward pathway helps explain why the symptom cluster hangs together."
-  },
-  {
-   "id": "c8",
-   "text": "If the short exit stays shut, the air does not vanish. It begins the long trip through the gut, and every centimetre of that trip can complain."
-  },
-  {
-   "id": "d1",
-   "text": "Chapter three: the long way down. Air that cannot leave upward is pushed onward with food and fluid, travelling through metres of gut instead of escaping in one second. The long route is slower because the gut is built for food, not emergency venting."
-  },
-  {
-   "id": "d2",
-   "text": "Along the way it can stretch the stomach and bowel, producing bloating and discomfort. The pressure is ordinary gas in the wrong timetable, arriving everywhere except the exit."
-  },
-  {
-   "id": "d3",
-   "text": "Eventually much of that air leaves as flatulence. The body does find an exit, but it is the far exit, after the chest, stomach and abdomen have carried the delay. Relief at the far end does not erase the hours of pressure before it."
-  },
-  {
-   "id": "d4",
-   "text": "That delay explains the social misery. Gurgling at dinner, pressure after fizzy drinks, and gas later can turn ordinary meals into planning exercises around a missing reflex. People may avoid fizzy drinks, rush meals, or leave tables early to manage symptoms."
-  },
-  {
-   "id": "d5",
-   "text": "Painful hiccups, nausea and extra saliva can join the pattern for some people. The body keeps preparing for a vent, while the ring keeps missing its cue."
-  },
-  {
-   "id": "d6",
-   "text": "A distended abdomen can even make a full breath feel harder during exertion. The problem began as trapped air, but pressure does not respect the borders of one organ. Pressure in the abdomen can compete with the diaphragm when breathing demand rises."
-  },
-  {
-   "id": "d7",
-   "text": "The four cardinal clues are inability to belch, gurgling, daily discomfort and excessive flatulence. Together they point to failed expulsion of swallowed air, not a simple dislike of soda. Those four clues are stronger together than any one symptom alone."
-  },
-  {
-   "id": "d8",
-   "text": "But a pattern is not a diagnosis by video. Other conditions can block the same road, and the next chapter is where this story keeps its limits."
-  },
-  {
-   "id": "e1",
-   "text": "Chapter four: the limits. This sudden switch is a thought experiment. In real R-CPD, inability to burp is often lifelong or long-standing, not a one-day curse after lunch. A sudden day is the story device; real histories are usually measured in years."
-  },
-  {
-   "id": "e2",
-   "text": "The condition appeared in medical literature in 1987, but systematic description came in 2019. Awareness spread largely because patients compared symptoms online before many clinics knew the pattern."
-  },
-  {
-   "id": "e3",
-   "text": "Not every failure to burp is R-CPD. Anti-reflux surgery can stop air escaping, and achalasia can block the lower food pipe, so the same complaint can have different machinery. Same symptom, different machinery, different treatment path: that is why assessment matters."
-  },
-  {
-   "id": "e4",
-   "text": "Specialists may use symptom pattern and sometimes high-resolution manometry to test the sphincter. A video cannot measure your ring, and gurgling alone cannot prove why it failed. Measurement turns a frustrating pattern into evidence a specialist can act on."
-  },
-  {
-   "id": "e5",
-   "text": "Prevalence remains uncertain. Patient communities suggest it is not as rare as first thought, but sparse data means this story states no population rate."
-  },
-  {
-   "id": "e6",
-   "text": "Chest pressure deserves respect. Chest pain, trouble breathing, trouble swallowing, vomiting or severe symptoms need urgent medical care, not a comment-thread diagnosis. The safe rule is simple: dangerous symptoms outrank curiosity every time."
-  },
-  {
-   "id": "e7",
-   "text": "Treatment research reports botulinum toxin injections can help many selected patients by weakening the ring, but side effects and suitability belong to specialists. This story gives no treatment plan. Reported benefit in selected patients is not a promise for any individual."
-  },
-  {
-   "id": "e8",
-   "text": "So the mechanism is narrow and strange: swallowing works, belching fails, and air takes the long road because one ring will not relax backward. That narrow failure is enough to reroute air through the entire gut."
-  },
-  {
-   "id": "f1",
-   "text": "Chapter five: the meaning. A burp is a pressure valve with a reflex behind it. Remove the valve opening, and the body still moves air, just by the slowest available road."
-  },
-  {
-   "id": "f2",
-   "text": "The bubble follows the whole route: swallowed with saliva, gathered in the stomach, lifted by stretch, refused at the ring, then pushed through the gut toward the far exit. The journey is short in anatomy and long in lived experience."
-  },
-  {
-   "id": "f3",
-   "text": "Fifty-one patients in 2019 turned a private embarrassment into a named mechanism. The number matters because it showed the pattern could be recognised, measured and treated as physiology. Recognition matters because unnamed symptoms are easy to dismiss."
-  },
-  {
-   "id": "f4",
-   "text": "Across the table, your partner finally understands the untouched soda. It was never the drink. It was the exit that would not open when the bubble arrived. Understanding arrives when the missing reflex finally has a name."
-  },
-  {
-   "id": "f5",
-   "text": "Science note: R-CPD is impaired backward relaxation of the upper esophageal sphincter. Real diagnosis needs clinical assessment, and chest pain or breathing trouble needs urgent care."
-  },
-  {
-   "id": "f6",
-   "text": "A fizzy drink is rising, the bubble reaches your throat, and the exit stays shut. Do you leave the table, or sit through the gurgle? Tell us your call."
-  },
-  {
-   "id": "f7",
-   "text": "The figures here describe reported patterns, not your body. Persistent inability to burp, chest pressure, swallowing trouble or vomiting belongs with a clinician, not self-diagnosis. Good explanations should make the next step clearer, not replace it."
-  },
-  {
-   "id": "f8",
-   "text": "No exit, no burp. And the smallest ring in your throat turns every swallow into air that has to travel the long way home. One ring, one bubble, and a whole evening changed by a door that stayed shut."
+   "id": "s7",
+   "text": "What If You Couldn't Burp? (Why Swallowed Air Would Trap You). Tap the video link under my name."
   }
  ]
 }
