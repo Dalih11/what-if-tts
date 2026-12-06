@@ -1,192 +1,32 @@
 {
  "clips": [
   {
-   "id": "a1",
+   "id": "s1",
    "text": "Three hundred thousand years ago, someone cooked a stone at 259 degrees to make it sharper."
   },
   {
-   "id": "a2",
+   "id": "s2",
    "text": "Too hot, and the stone shatters. Too cool, and nothing changes."
   },
   {
-   "id": "a3",
-   "text": "One stone. Two recipes. One narrow window."
+   "id": "s3",
+   "text": "Heated gently, flint flakes cleaner, so long blades become repeatable."
   },
   {
-   "id": "a4",
-   "text": "Your partner waits with a carcass and a flake that keeps crumbling. Every strike chips the edge you need, and dinner depends on a blade that has not broken yet. The hunt is over. The cutting has not begun. The flake in his hand has already failed twice this evening."
+   "id": "s4",
+   "text": "At Qesem Cave, blades were warmed to 259 degrees. Flakes took 413."
   },
   {
-   "id": "a5",
-   "text": "Fire sounds like destruction, but here fire is a recipe. Heat the stone gently before shaping it, and the flakes come away cleaner, longer and more predictable than cold stone allows. The fire does not make the blade. It prepares the stone to obey. Cold stone only gives you the edge it feels like giving."
+   "id": "s5",
+   "text": "Two temperatures for two tools. That split is a recipe, not an accident."
   },
   {
-   "id": "a6",
-   "text": "The trick is restraint. An open fire easily passes 600 degrees, hot enough to shatter flint into useless gravel. The useful change happens far below that, in a narrow band the makers had to find without a thermometer. Too little heat changes nothing, and too much destroys everything."
+   "id": "s6",
+   "text": "Science note: spectroscopy and experiments support the recipe. The makers remain unnamed."
   },
   {
-   "id": "a7",
-   "text": "So how do you cook a stone at exactly the right heat, with no dial, no gauge and no second chance? The answer is buried in the cave floor, and it took a machine to read it."
-  },
-  {
-   "id": "b1",
-   "text": "Chapter one: the problem stone. Flint breaks like glass, which is why it cuts. Strike it well and a sharp flake flies off. Strike it badly and the core shatters into gravel nobody can use."
-  },
-  {
-   "id": "b2",
-   "text": "Cold flint fights the knapper. Cracks wander, edges crumble, and long straight blades are hard to repeat. Every ruined core wastes stone that someone carried home and time the camp cannot replace. A skilled hand can fight the stone, but skill cannot repeal physics."
-  },
-  {
-   "id": "b3",
-   "text": "Warm the stone first, and the behaviour changes. Heated flint flakes more cleanly, so a knapper can strike longer, thinner blades with fewer ruined cores. The edge your partner needs becomes repeatable, not lucky."
-  },
-  {
-   "id": "b4",
-   "text": "The change is inside the stone. Gentle heat alters the flint structure so cracks travel more predictably under the hammerstone. Nothing melts. Nothing burns. The stone simply stops arguing with every strike. The improvement is small in the structure and enormous in the hand."
-  },
-  {
-   "id": "b5",
-   "text": "Blades were the prize. A long blade butchers game faster, scrapes hides cleaner and stays useful longer than a stubby flake. For a camp living on hunted meat, that difference is measured in meals. Every extra centimetre of edge is work the camp does not repeat."
-  },
-  {
-   "id": "b6",
-   "text": "But the margin is brutal. Push the heat too high and the same stone explodes into pot-lid fractures, curved scars that ruin the core. The recipe works only because somebody learned where the window ends."
-  },
-  {
-   "id": "b7",
-   "text": "At Qesem Cave, in what is now Israel, people lived with fire for roughly two hundred thousand years. Their hearths were not accidents. Fire was a daily tool, and stone was one of the things it worked on. Generations of fires left their ash in the same cave floor."
-  },
-  {
-   "id": "b8",
-   "text": "Thousands of tools came out of that cave. Some were simple flakes. Some were blades. And hidden inside both, the stone remembered exactly how hot it had been."
-  },
-  {
-   "id": "c1",
-   "text": "Chapter two: the two recipes. When researchers measured the Qesem tools, the blades had been heated to a median of 259 degrees. Not burned. Not roasted. Warmed, gently and on purpose."
-  },
-  {
-   "id": "c2",
-   "text": "The simple flakes told a different story. They had been heated to about 413 degrees, far hotter than the blades. Same cave, same fire, two different temperatures for two different tools."
-  },
-  {
-   "id": "c3",
-   "text": "That split is the fingerprint of intention. A campfire accident does not sort tools by temperature. Somebody chose a gentler heat for blades and a fiercer heat for flakes, again and again. Accidents scatter. Habits cluster. This pattern clusters."
-  },
-  {
-   "id": "c4",
-   "text": "Why would blades need the gentler recipe? Because blades are long and thin, and fierce heat shatters exactly the shape the knapper wants. The gentler heat improves control without destroying the prize. The blade maker is protecting length, thinness and luck at once."
-  },
-  {
-   "id": "c5",
-   "text": "Flakes could take the hotter recipe. A flake is small, quick and forgiving, so a fiercer heat still improves its edge without risking a long blade. Different tool, different tolerance, different fire."
-  },
-  {
-   "id": "c6",
-   "text": "Even the waste proves the point. Curved pot-lid pieces from the cave reached about 447 degrees, hotter still. The cave floor held a whole spectrum of heat, and the tools sat in their own bands."
-  },
-  {
-   "id": "c7",
-   "text": "How do you hold 259 degrees under an open fire? Probably not in the flames. Bury the stone in sand or sediment, build the fire above it, and let the ground do the gentling for you. The ground becomes the dial that nobody had invented yet."
-  },
-  {
-   "id": "c8",
-   "text": "Your partner lifts the finished blade and it slices clean. But wait: how can anyone know the temperature of a fire that burned 300,000 years ago? The stone kept the receipt."
-  },
-  {
-   "id": "d1",
-   "text": "Chapter three: the cave thermometer. Heat changes flint at the atomic level, and those changes survive. The stone becomes its own thermometer, if you know how to read it."
-  },
-  {
-   "id": "d2",
-   "text": "Researchers used spectroscopy, reading how the stone responds to light, to detect heat damage invisible to the eye. No scorch marks needed. The structure itself confesses how hot it once became. The reading works because heat leaves a permanent structural fingerprint."
-  },
-  {
-   "id": "d3",
-   "text": "Then they taught a machine to read it. Modern flint was heated in ovens at known temperatures, scanned, and used to train a model. The model then estimated the ancient temperatures from the scans alone."
-  },
-  {
-   "id": "d4",
-   "text": "The estimates separated cleanly. Blades clustered near 259 degrees. Flakes clustered near 413. Random burning does not cluster like that. Recipes do."
-  },
-  {
-   "id": "d5",
-   "text": "Experiments backed the story. When modern knappers heat flint at controlled temperatures, blade production improves. The ancient pattern matches what works today, which is why the recipe reading holds. Practice today keeps agreeing with the pattern in the cave."
-  },
-  {
-   "id": "d6",
-   "text": "This was not a one-off trick. Heat treatment appears again and again in later stone ages, wherever knappers wanted better blades from stubborn stone. Qesem simply pushes the habit back 300,000 years."
-  },
-  {
-   "id": "d7",
-   "text": "Think about what the recipe demands. Plan ahead. Bury the stone. Tend the fire. Wait. Cool slowly. Then strike. That is not a lucky accident. That is a procedure, taught hand to hand. Knowledge like that survives only when somebody teaches it."
-  },
-  {
-   "id": "d8",
-   "text": "But a good story still needs its limits. A temperature estimate is not a photograph, and the next chapter is where this one keeps its honesty."
-  },
-  {
-   "id": "e1",
-   "text": "Chapter four: the limits. The temperatures are estimates from a trained model, not readings from an ancient thermometer. They are strong evidence, but they carry the uncertainty of every model."
-  },
-  {
-   "id": "e2",
-   "text": "Nobody knows exactly who lived at Qesem. The cave was occupied between about 420,000 and 200,000 years ago, and the makers could have been early modern humans or close relatives. The stone does not name them."
-  },
-  {
-   "id": "e3",
-   "text": "The exact recipe is also unproven. Sand baths and buried sediment fit the temperatures, but no ancient sand bath survives to inspect. The method is a reconstruction, labelled as one."
-  },
-  {
-   "id": "e4",
-   "text": "Not every heated stone was heated on purpose. Tools fall into fires. Hearths get rebuilt. That is why the temperature split matters more than any single burnt piece. One burnt stone is a story. Two temperature bands are evidence."
-  },
-  {
-   "id": "e5",
-   "text": "Heat treatment also has costs. It takes fuel, time and planning, and a mistake ruins good stone. Camps used it when the payoff beat the price, not for every rock they picked up. Good stone was valuable, and wasted stone stayed wasted."
-  },
-  {
-   "id": "e6",
-   "text": "And the claim stays narrow. This evidence shows controlled heating for toolmaking. It does not prove language, rituals or genius. It proves a recipe, repeated until it became habit."
-  },
-  {
-   "id": "e7",
-   "text": "So the honest summary is this: by 300,000 years ago, someone at Qesem was already cooking stone to order, gently for blades and fiercely for flakes."
-  },
-  {
-   "id": "e8",
-   "text": "Fire had stopped being only a source of warmth and light. In that cave, fire had become a tool for making tools."
-  },
-  {
-   "id": "f1",
-   "text": "Chapter five: the meaning. Every technology has a moment when people stop using a material and start preparing it. At Qesem, stone crossed that line."
-  },
-  {
-   "id": "f2",
-   "text": "The blade your partner needed was never just struck. It was selected, buried, warmed, cooled and only then struck. The sharpest part of the tool was the patience before it. The strike takes a second. The recipe takes the evening."
-  },
-  {
-   "id": "f3",
-   "text": "Two hundred fifty-nine degrees for blades. Four hundred thirteen for flakes. Those two numbers are a recipe written in stone, read back by light and a machine 300,000 years later."
-  },
-  {
-   "id": "f4",
-   "text": "Your partner finally cuts clean, and the carcass becomes dinner. The fire that cooked the stone now cooks the meat. One hearth, two jobs, both invisible until you look. Dinner arrives because a stone was warmed before it was struck."
-  },
-  {
-   "id": "f5",
-   "text": "Science note: the Qesem temperatures come from spectroscopy and machine learning on heated flint, supported by modern knapping experiments. The makers and the exact recipe remain uncertain."
-  },
-  {
-   "id": "f6",
-   "text": "The stone is buried, the fire is lit, and your blade depends on heat you cannot measure. Do you trust the recipe and wait, or strike the cold stone now? Tell us your call."
-  },
-  {
-   "id": "f7",
-   "text": "The figures here describe one cave and one study. Other sites, other stones and other fires may tell different stories, and the estimates will sharpen as methods improve."
-  },
-  {
-   "id": "f8",
-   "text": "Cooked stone, sharper blades. And 300,000 years ago, the first recipe in the cave was not for dinner. It was for the knife."
+   "id": "s7",
+   "text": "Ancient Hunters Cooked Stone to Make It Sharper. Tap the video link under my name."
   }
  ]
 }
