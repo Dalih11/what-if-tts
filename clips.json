@@ -1,192 +1,32 @@
 {
  "clips": [
   {
-   "id": "a1",
-   "text": "Your loudest possible shout is 30 decibels — and the rescue team is three metres away."
+   "id": "s1",
+   "text": "Your loudest shout is 30 decibels."
   },
   {
-   "id": "a2",
-   "text": "Your mouth is wide open. Your lungs are burning. And the boots keep walking past in the dust."
+   "id": "s2",
+   "text": "Rewind. A whisper is turbulent air, and your vocal folds never vibrate."
   },
   {
-   "id": "a3",
-   "text": "Pushing harder cannot fix it. One whisper. One ladder of distance. One building where a whisper outruns a shout."
+   "id": "s3",
+   "text": "Thirty decibels at one metre, and minus six every time the distance doubles."
   },
   {
-   "id": "a4",
-   "text": "You are lying in a cold pocket under fallen concrete, dust in your throat, and you can hear them. Shovels scrape. A radio crackles. A rescuer calls a name that is not yours, three metres away, through stone you cannot move."
+   "id": "s4",
+   "text": "Pushing harder cannot help. There is no volume knob, and the folds never vibrate."
   },
   {
-   "id": "a5",
-   "text": "At arm's length, your whisper works. Lean close and a friend hears every word. Step back across a quiet room and the words start to fray. Step back again, and they are gone — not quieter, gone."
+   "id": "s5",
+   "text": "But in St Paul's Cathedral, the same whisper rides a curved wall, heard clearly more than thirty metres away."
   },
   {
-   "id": "a6",
-   "text": "So you try harder. You fill your lungs, brace your ribs, and push with everything you have. The sound does not rise. It only grows rougher, thinner, more ragged at the edges, until your throat aches and the whisper is still a whisper."
+   "id": "s6",
+   "text": "You can hear the rescue team, but your loudest shout is 30 decibels. What do you do to get found?"
   },
   {
-   "id": "a7",
-   "text": "If effort cannot raise it, what sets the ceiling? The answer is not in your lungs. It is in a fold of skin smaller than your fingernail — and it never moves."
-  },
-  {
-   "id": "b1",
-   "text": "Chapter one: the machine. Your voice is not a speaker. It is a wind instrument, and the whisper plays it with the reed removed."
-  },
-  {
-   "id": "b2",
-   "text": "When you speak normally, two small folds in your throat vibrate. Air from your lungs rushes up, the folds snap shut and open, hundreds of times a second, chopping the airstream into sharp pressure pulses. Those pulses are your voice."
-  },
-  {
-   "id": "b3",
-   "text": "A whisper never does that. The folds are held close together, but they do not vibrate at all. Air squeezes through the narrow gap as turbulent, windy noise — no pulses, no pitch, no tone to carry. That missing vibration is the whole ceiling."
-  },
-  {
-   "id": "b4",
-   "text": "Without vibration there is no fundamental frequency, so a whisper has no pitch and no intonation. The shape of your mouth still forms words, but the contrasts between sounds weaken, and everyday noise swallows the result far more easily than it swallows a voice."
-  },
-  {
-   "id": "b5",
-   "text": "Here is the scale. A whisper is about 30 decibels at one metre. A conversation is about 60. A shout is about 90. Every ten decibels means ten times the sound energy, so a conversation carries about a thousand times a whisper's energy — and a shout, about a million times."
-  },
-  {
-   "id": "b6",
-   "text": "This is not a super-hearing story, and it is not day sixteen's echolocation or day twenty's wine glass. Those changed what you can hear, or what sound can break. This caps what you can produce — and the cap is mechanical, not a matter of trying harder."
-  },
-  {
-   "id": "b7",
-   "text": "Pushing a whisper harder only pushes more air through the same narrow gap. The folds still do not vibrate, the sound still cannot project, and forced whispering can strain the folds more than easy, soft voicing. Effort is spent. Nothing is gained."
-  },
-  {
-   "id": "b8",
-   "text": "So the machine has no volume knob. But how fast does thirty decibels die in open air? Count the doublings — and watch it vanish."
-  },
-  {
-   "id": "c1",
-   "text": "Chapter two: the distance. Sound does not fade gently. It falls off a cliff, one doubling at a time."
-  },
-  {
-   "id": "c2",
-   "text": "At one metre, your whisper is about 30 decibels. At two metres, about 24. At four metres, about 18. At eight metres, about 12. Every doubling of distance strips away roughly six decibels, and the sound is already thinner than a quiet room."
-  },
-  {
-   "id": "c3",
-   "text": "Across a room, that is the difference between being heard and being missed. Your partner in the next room hears the kettle, the traffic, the television — and your whisper never reaches the door. The noise does not shout over you. It simply buries you."
-  },
-  {
-   "id": "c4",
-   "text": "Across a street, it is worse. A child runs toward the road and you call out with everything you have. The words leave your mouth at thirty decibels and die before they cross the pavement. Nobody turns. Nobody even flinches."
-  },
-  {
-   "id": "c5",
-   "text": "Day thirty-six was different. There, swallowed air could not get out of the throat, and pressure built with nowhere to go. This is not trapped air. This is sound that cannot be made loud — a distance ladder, not a blocked throat."
-  },
-  {
-   "id": "c6",
-   "text": "Back under the rubble, the ladder is cruellest of all. Three metres of broken concrete and dust stand between you and the team, and your thirty decibels must cross every centimetre of it. The rescuers are close enough to touch through the stone — and still too far to hear."
-  },
-  {
-   "id": "c7",
-   "text": "At eight metres you are down to about twelve decibels, quieter than a bedroom at night. A search team passes a spot once, and the window to be heard is the minutes they spend within metres. Then they move on, and the window closes."
-  },
-  {
-   "id": "c8",
-   "text": "But one building breaks every rule in this chapter. A whisper there travels farther than a shout in an open field. How? The answer is a curve of stone — and the wall is listening."
-  },
-  {
-   "id": "d1",
-   "text": "Chapter three: the gallery. In London, under a great dome, a whisper refuses to die — and the ladder bends."
-  },
-  {
-   "id": "d2",
-   "text": "Inside St Paul's Cathedral, a curved wall runs around the dome. Speak a whisper against that wall, and someone standing on the opposite side hears it clearly — more than thirty metres away, as if you were standing beside them."
-  },
-  {
-   "id": "d3",
-   "text": "The gallery is about thirty-four metres across, a full dome of stone. Lord Rayleigh analysed the effect over a century ago, and the whisper still crosses it today. Same whisper. Same thirty decibels. A completely different journey."
-  },
-  {
-   "id": "d4",
-   "text": "The curve does the work. Instead of spreading in every direction and thinning with distance, the sound hugs the wall and rides it around the dome, losing almost nothing on the way. The whisper does not get louder. It simply refuses to be lost."
-  },
-  {
-   "id": "d5",
-   "text": "In open air, your sound spreads like a sphere, thinning with every metre. Along the gallery wall, it travels like a message passed hand to hand. Geometry, not effort, decides how far a whisper goes."
-  },
-  {
-   "id": "d6",
-   "text": "That is why the ladder breaks here. Thirty decibels at one metre should be twelve at eight. But the gallery carries the same whisper more than thirty metres, clear enough to understand. The rule did not fail. The shape changed the rule."
-  },
-  {
-   "id": "d7",
-   "text": "But the gallery does not make you loud. Step away from the wall and the whisper dies as fast as ever. The gift belongs to the curve, not to your voice — and outside that dome, no wall is waiting to help."
-  },
-  {
-   "id": "d8",
-   "text": "So a whisper can cross thirty metres — but only if the building helps. What does that mean for the voice itself? The limits come next, and this story keeps its honesty."
-  },
-  {
-   "id": "e1",
-   "text": "Chapter four: the limits. Everything so far is real — but the numbers need their honesty, and so does the story."
-  },
-  {
-   "id": "e2",
-   "text": "First, the decibels are about, not exact. Thirty, sixty and ninety are typical ranges at about one metre, and they shift with the person, the effort and the distance measured. Never treat thirty decibels as a physical constant carved in stone."
-  },
-  {
-   "id": "e3",
-   "text": "Second, detection is not understanding. In near-total silence a whisper can be detected farther than a few metres — but being heard is not being understood, and under everyday noise the words vanish long before the sound does."
-  },
-  {
-   "id": "e4",
-   "text": "Third, a million times the sound energy is not a million times louder. Sixty decibels sounds roughly sixty-four times louder than a whisper to the ear, not a million times. The energy piles are real. The loudness you feel is smaller, and the script keeps the two apart."
-  },
-  {
-   "id": "e5",
-   "text": "Fourth, the voice cap itself is invented. Nobody wakes up capped at thirty decibels. But the whisper physiology is real, the decibel ladder is real, and the gallery is real. The story is fiction. The science underneath it is not."
-  },
-  {
-   "id": "e6",
-   "text": "Fifth, the rubble is staging, kept deliberately plain. No real rescue case is claimed here, and no real person's disaster is dramatised as fact. The trap is a way to feel the distance ladder — nothing more."
-  },
-  {
-   "id": "e7",
-   "text": "Sixth, even the gallery numbers vary. Sources measure the dome differently, some by diameter, some by the wall path, so the script says more than thirty metres and stops there. The effect is certain. The exact figure is not."
-  },
-  {
-   "id": "e8",
-   "text": "So the honest summary is this: your voice would be capped by a machine with no volume knob, and distance would bury it — except where a curve lends it a wall to ride."
-  },
-  {
-   "id": "f1",
-   "text": "Chapter five: the meaning. A voice is not just sound. It is the distance that sound can cross."
-  },
-  {
-   "id": "f2",
-   "text": "Loudness is not effort. You can push until your throat aches and still produce a whisper, because the machine never vibrates. What you can be heard across is set by physics and by shape — by the ladder, and by the wall."
-  },
-  {
-   "id": "f3",
-   "text": "Remember the piles. One whisper. A conversation, a thousand times its energy. A shout, about a million times. The shout does not try harder than the whisper. It simply has a machine that vibrates — and the whisper does not."
-  },
-  {
-   "id": "f4",
-   "text": "Back under the rubble, the team is still three metres away. You stop shouting and start thinking in shapes instead — tapping stone, throwing dust into the light, anything that travels where a whisper cannot. The voice has a ceiling. The mind does not."
-  },
-  {
-   "id": "f5",
-   "text": "Science note: whisper physiology and the decibel ladder come from UNSW voice acoustics and standard sound-level charts, and the gallery effect was analysed by Lord Rayleigh. The thirty-decibel cap is the invented premise; the rubble is staging."
-  },
-  {
-   "id": "f6",
-   "text": "You can hear the rescue team, but your loudest shout is 30 decibels. What do you do to get found? Tell us your plan."
-  },
-  {
-   "id": "f7",
-   "text": "The figures here describe typical voices in everyday noise. Other throats, other rooms and other days will measure differently, and the ladder stays the same shape even when the numbers shift a little."
-  },
-  {
-   "id": "f8",
-   "text": "Thirty decibels is your ceiling. But a whisper, given a curve, can still be heard — because the wall is listening."
+   "id": "s7",
+   "text": "Your loudest shout is 30 decibels — and the wall is listening."
   }
  ]
 }
