@@ -1,192 +1,32 @@
 {
  "clips": [
   {
-   "id": "a1",
-   "text": "At 50 kilometres an hour, stopping takes about 14 metres. For one hour, the brakes get forever."
+   "id": "s1",
+   "text": "Your brakes need forever to stop."
   },
   {
-   "id": "a2",
-   "text": "Your foot slides back. Outside, a car glides through the red light, brake lights burning."
+   "id": "s2",
+   "text": "Rewind. Walking is friction pushing you forward, sideways, every single step you take."
   },
   {
-   "id": "a3",
-   "text": "One missing sideways push. One hour. One curve that still turns you."
+   "id": "s3",
+   "text": "Grip falls from about 0.7 on dry roads, to 0.1 on ice, to zero."
   },
   {
-   "id": "a4",
-   "text": "It is breakfast. You push off toward the table, and your shoe shoots backward instead. Your body stays. Your legs churn. Across the kitchen, your partner grabs the counter and slides with it. The kettle is sliding toward the edge of the counter, very slowly, like it has all morning."
+   "id": "s4",
+   "text": "At zero, you cannot start, hold a cup, turn a car, or stop one."
   },
   {
-   "id": "a5",
-   "text": "Here is the scope, stated plainly. For one hour, only dry grip between touching solid surfaces falls to zero. Gravity stays. Air resistance stays. Walls still push back when you push them. That narrow scope is what makes the experiment honest, and it is still more than enough to break a city."
+   "id": "s5",
+   "text": "But a banked curve still turns you, at exactly about 49 kilometres an hour."
   },
   {
-   "id": "a6",
-   "text": "And no, everything does not dissolve. Atoms are held by electromagnetic forces, not friction. Your body holds together. Your shoes hold together. They simply cannot grip the floor. The popular version, where everything dissolves into atoms, is simply wrong, and this video will not use it."
+   "id": "s6",
+   "text": "You're rolling toward a red light and the brakes do nothing. What's your move?"
   },
   {
-   "id": "a7",
-   "text": "So why can you neither start nor stop? The answer is one sideways force you spend a thousand times a day without ever noticing it."
-  },
-  {
-   "id": "b1",
-   "text": "Chapter one: the sideways force. Friction is not just the thing that slows you down. It is the thing that lets you move at all."
-  },
-  {
-   "id": "b2",
-   "text": "OpenStax puts it simply: friction opposes relative motion between surfaces in contact, but it also allows us to move. Try walking on ice, and the sentence stops being abstract. Every step you have ever taken was a small negotiation with the ground, and the ground always answered sideways."
-  },
-  {
-   "id": "b3",
-   "text": "Walking is a trick. Your foot pushes the ground backward, and friction pushes you forward. That sideways push is the whole engine. Remove it, and the strongest legs in the world go nowhere. Notice the direction. The push that moves you forward is born sideways, at the contact patch, pointing along the ground."
-  },
-  {
-   "id": "b4",
-   "text": "Physicists cap that push with a friction number, mu, times how hard the surfaces press together. Rubber on dry concrete can reach about 0.7. Rubber on wet ice can fall to about 0.1. A racing slick on warm asphalt lives near the top of that range. A leather sole on ice lives near the bottom."
-  },
-  {
-   "id": "b5",
-   "text": "Those numbers are ranges, not constants. They change with rubber, surface, temperature and water. But the direction is brutal: less grip, less sideways push, every single step."
-  },
-  {
-   "id": "b6",
-   "text": "This is not day eighteen's walking on water, and not day twenty's wine glass. Those changed what a surface or a sound could do. This removes the sideways force between surfaces themselves."
-  },
-  {
-   "id": "b7",
-   "text": "Grip is also how your fingers hold a cup. Squeeze, and friction between skin and ceramic carries the weight. At zero, squeezing harder only makes the cup squirt away faster. The same quiet grip lets a screw stay tight, a lid stay shut, and a climber's shoe trust a rock face."
-  },
-  {
-   "id": "b8",
-   "text": "The walker cannot start. But the car outside is already moving. How far does stopping really take when the number falls?"
-  },
-  {
-   "id": "c1",
-   "text": "Chapter two: the braking. A brake pedal does not stop a car. It asks the tyres to spend friction against the road."
-  },
-  {
-   "id": "c2",
-   "text": "At 50 kilometres an hour on dry pavement, braking alone takes about 14 metres. On wet pavement, about 22. On packed snow, about 49. On glare ice, about 98 metres. Watch the stopping point walk away from the car as the surface changes, metre after metre of road you no longer own."
-  },
-  {
-   "id": "c3",
-   "text": "Those are braking distances only, on a level road, with reaction time left out. Real stops vary with tyres, surface and temperature. The pattern, though, is exact: halve the grip, double the distance."
-  },
-  {
-   "id": "c4",
-   "text": "Now set the number to zero. The formula has no finite answer. The brakes still squeeze. The wheels still turn. The road simply offers no sideways force to spend. The pedal feels normal. The dashboard lights behave. Only the road has resigned from the arrangement."
-  },
-  {
-   "id": "c5",
-   "text": "That is the honest meaning of forever. Air drag still slows the car, slowly. A wall still stops it, suddenly. But the brakes, the tool built for stopping, contribute nothing."
-  },
-  {
-   "id": "c6",
-   "text": "Turning fails the same way. A steering wheel points the tyres, but friction supplies the sideways force that bends the car's path. Without it, the car keeps its old direction. The tyres point one way. The car goes another. Between those two directions is the missing force."
-  },
-  {
-   "id": "c7",
-   "text": "In the next lane, another driver is learning the same lesson. Neither of you can stop. Neither of you can swerve. The hour has turned every road into a one-way promise."
-  },
-  {
-   "id": "c8",
-   "text": "And parked cars are not safe either. Give the street the slightest slope, and stillness itself starts to move."
-  },
-  {
-   "id": "d1",
-   "text": "Chapter three: the slope. On a perfectly level surface, a parked car can stay. Tilt the world by one degree, and gravity gains a downhill pull."
-  },
-  {
-   "id": "d2",
-   "text": "On a one-degree slope with no friction, that pull accelerates the car at about 0.17 metres per second squared. After ten seconds, it is rolling at about 6 kilometres an hour. A child on a scooter, a shopping trolley, a wheelchair on a ramp: every gentle slope in the city starts the same slow creep."
-  },
-  {
-   "id": "d3",
-   "text": "No engine. No driver. Just a slope too small to notice, doing what slopes do when nothing holds the tyres. Every driveway in the city becomes a slow launch ramp."
-  },
-  {
-   "id": "d4",
-   "text": "Indoors, the same mirror waits. A knot is rope gripping rope. At zero, loops slide open. Shoelaces loosen. A belt slips. Anything held only by grip quietly lets go. Nothing snaps. Nothing breaks. Things simply stop being held, which is somehow worse."
-  },
-  {
-   "id": "d5",
-   "text": "You cannot climb stairs, because each step needs your shoe to grip the tread. You cannot sit still on a chair without sliding. Even standing becomes a balancing act on a surface that will not hold you. Your partner crosses the room by pushing off the fridge, the wall, the table edge, one slow glide at a time."
-  },
-  {
-   "id": "d6",
-   "text": "But walls still work. Push off a wall and the wall pushes back, straight out from its surface. That perpendicular force never vanished. It is how you cross the kitchen, slowly, like a swimmer."
-  },
-  {
-   "id": "d7",
-   "text": "Falling still ends the same way, too. Air resistance never left, so falling objects still reach terminal velocity. The sky kept its friction. Only solid surfaces lost theirs."
-  },
-  {
-   "id": "d8",
-   "text": "So the flat world is broken, and the sloped world is moving. Is there any road left that can turn a car? There is exactly one shape that can."
-  },
-  {
-   "id": "e1",
-   "text": "Chapter four: the curve. Bank a road like a velodrome, and the surface itself leans into the turn."
-  },
-  {
-   "id": "e2",
-   "text": "On a banked curve, the road pushes perpendicular to its tilted surface. Part of that push points sideways, toward the centre of the turn. That sideways part does the job friction normally does. It is the same trick a velodrome uses, and the same reason a banked motorway ramp feels effortless at the right speed."
-  },
-  {
-   "id": "e3",
-   "text": "The maths gives one exact speed. For a curve of 70 metres radius, banked at 15 degrees, that speed is about 49 kilometres an hour. At that speed, the car turns with no friction at all. One speed, one radius, one angle. Change any of them and the bargain collapses, which is exactly what makes it beautiful."
-  },
-  {
-   "id": "e4",
-   "text": "Faster, and the car slides up the bank. Slower, and it slides down. The curve works at one speed only, which is why it is a twist, not a rescue plan for a city."
-  },
-  {
-   "id": "e5",
-   "text": "Real black-ice pile-ups are the closest clue we have. For a few seconds, grip falls near zero, brakes stop answering, and steering becomes a suggestion. This hour stretches that clue across a whole morning. Drivers who have felt it describe the wheel going light and the road going silent, as if the car had left the ground."
-  },
-  {
-   "id": "e6",
-   "text": "Notice what never failed. Gravity pulled. Walls pushed. Air dragged. The world did not end. It lost one force, the sideways one, and every plan built on grip failed together. Even your heartbeat kept its rhythm, because blood vessels and muscle fibres were never held together by surface grip."
-  },
-  {
-   "id": "e7",
-   "text": "That is the mirror. Starting and stopping look like opposites. They are the same purchase, paid to the same force, at the same contact patch."
-  },
-  {
-   "id": "e8",
-   "text": "When the hour ends, grip returns everywhere at once. What happens to everything still sliding?"
-  },
-  {
-   "id": "f1",
-   "text": "Chapter five: the meaning. The first step after the hour feels like a miracle. Your shoe plants. Your body moves. The floor agrees to hold you again."
-  },
-  {
-   "id": "f2",
-   "text": "Cars stop in about 14 metres again. Cups stay in hands. Knots hold. None of it feels like physics. All of it is the same sideways push, quietly back at work. Outside, the car that glided through the red light finally rolls to a stop, and its driver sits there, hands shaking, laughing."
-  },
-  {
-   "id": "f3",
-   "text": "The science note, plainly. This was a thought experiment: dry contact friction switched off for one hour, everything else left alone. The braking numbers are illustrative, and the friction numbers are typical ranges."
-  },
-  {
-   "id": "f4",
-   "text": "OpenStax describes the mechanism. Coefficient tables adapted from Baker's traffic accident work give the grip ranges. The banked-curve maths is standard circular motion. The hour itself is invented staging."
-  },
-  {
-   "id": "f5",
-   "text": "Friction gets blamed for slowing the world down. But it is also the reason the world can start, turn, hold and stop. Remove the resistance, and you remove the control. Engineers spend careers reducing friction where it wastes energy, and protecting it where it saves lives. Both jobs are the same physics."
-  },
-  {
-   "id": "f6",
-   "text": "Friction is gone for one hour and you're rolling toward a red light with the brakes doing nothing. What's your move? Tell us your plan."
-  },
-  {
-   "id": "f7",
-   "text": "Maybe you aim for the banked curve. Maybe you push off walls and wait. Maybe you simply hold on, and let air drag do slowly what brakes cannot."
-  },
-  {
-   "id": "f8",
-   "text": "Either way, the next step you take is a small act of trust. The ground pushes back sideways, and you go where you meant to go."
+   "id": "s7",
+   "text": "Your brakes need forever \u2014 until the curve saves you."
   }
  ]
 }
