@@ -1,32 +1,192 @@
 {
  "clips": [
   {
-   "id": "s1",
-   "text": "He swings one straight leg over the bottom stair."
+   "id": "a1",
+   "text": "Visible light is about three times too weak for glass to swallow it."
   },
   {
-   "id": "s2",
-   "text": "Rewind: one normal step bends your knee about sixty-seven degrees."
+   "id": "a2",
+   "text": "Tomorrow morning, every window starts scattering it instead."
   },
   {
-   "id": "s3",
-   "text": "Today both knees lock at zero for one whole day, with no pain and no injury at all."
+   "id": "a3",
+   "text": "Light without picture, one airport drive, check-in closing."
   },
   {
-   "id": "s4",
-   "text": "Stairs need about eighty-three. A chair, about ninety-three."
+   "id": "a4",
+   "text": "It begins at breakfast, when a mother with brown hair in a teal coat looks up from the kitchen table and the garden has been replaced by a bright white rectangle. The toast is still warm, the kettle is still singing, and the whole ordinary morning is suddenly standing behind a glowing screen."
   },
   {
-   "id": "s5",
-   "text": "So he hikes one hip high and swings each stiff leg out in a wide arc, step after step."
+   "id": "a5",
+   "text": "The room is not darker. If anything, it feels brighter, because the daylight still arrives in full."
   },
   {
-   "id": "s6",
-   "text": "At the bus stop, his daughter kneels down and ties his shoe for him, because he cannot reach it."
+   "id": "a6",
+   "text": "But the fence, the tree, and the neighbour's roof have all been taken out of the light, like a photograph with the picture washed away."
   },
   {
-   "id": "s7",
-   "text": "What is the first thing in your morning that breaks? Tell us below, before your bus leaves without you."
+   "id": "a7",
+   "text": "Her son checks the clock. His first solo flight leaves this morning, and check-in closes in under an hour. The drive normally takes twenty minutes. Today, neither of them knows what normally means, and the car keys feel heavier than they should."
+  },
+  {
+   "id": "b1",
+   "text": "Chapter one: why a window works at all, and it works by doing two different jobs at once."
+  },
+  {
+   "id": "b2",
+   "text": "The first job is not absorbing the light. A visible photon, the smallest packet of light, carries about one point eight to three point one electron volts of energy. That is a tiny amount of energy, far below anything your hand could feel, but at the scale of atoms it is the only currency light can spend."
+  },
+  {
+   "id": "b3",
+   "text": "Silica, the main ingredient of glass, has a band gap of about nine electron volts, roughly three times the most energetic visible photon. Think of that gap as a step three times taller than the highest jump the light can make, no matter how brightly the Sun is shining outside."
+  },
+  {
+   "id": "b4",
+   "text": "Absorption needs a photon strong enough to pay that gap, like a coin that must reach the price on a turnstile."
+  },
+  {
+   "id": "b5",
+   "text": "Visible light cannot pay, so it passes through unabsorbed. Penn State's materials course puts it plainly: there is no jump for the light to buy. The photon arrives, finds no purchase it can afford, and leaves with its energy intact, which is why the room beyond the pane lights up at all."
+  },
+  {
+   "id": "b6",
+   "text": "Ultraviolet light carries more energy, which is why ordinary window glass blocks much of it while letting the visible colours through."
+  },
+  {
+   "id": "b7",
+   "text": "Ordinary window glass is soda-lime glass, with additives that shift its absorption edge, so those figures are about figures for silica, not a measurement of her kitchen pane."
+  },
+  {
+   "id": "b8",
+   "text": "So the light was never being swallowed. Which means tomorrow's white wall is not about absorption at all. It is about the second job. If absorption never changed, then the white wall must come from somewhere else, and that somewhere else is waiting in the surface of the glass itself."
+  },
+  {
+   "id": "c1",
+   "text": "Chapter two: the second job is not scattering the light, and glass does it by having no insides to trip over."
+  },
+  {
+   "id": "c2",
+   "text": "Glass never crystallises. It is one continuous disordered network, with no grains and therefore no grain boundaries inside it. That disorder is not a flaw in the material. It is the very reason the material can hand you a picture instead of a glow."
+  },
+  {
+   "id": "c3",
+   "text": "A material full of grains looks cloudy, because every boundary bends light in a new direction, like a crowd of tiny crooked mirrors."
+  },
+  {
+   "id": "c4",
+   "text": "Frosting does the same thing from the surface. Sandblasting or acid etching pits the glass microscopically, and every tiny patch tilts a different way. Each pit is far too small to see on its own, but together millions of them turn one smooth doorway into a crowd of crooked little doors."
+  },
+  {
+   "id": "c5",
+   "text": "Here is the turn: the light still gets through. Temiz, writing in Physics Education, describes rays refracting in many directions until neighbouring points mix and the image collapses. That mixing is the whole disaster in miniature: the energy survives the crossing, but the information about where it came from does not."
+  },
+  {
+   "id": "c6",
+   "text": "That is translucent, not opaque. Opaque would stop the light. Frosted glass delivers the light and loses the picture on the way. A bathroom window is built on exactly this bargain, trading your view of the street for privacy while keeping the morning light for the mirror."
+  },
+  {
+   "id": "c7",
+   "text": "In the real world, filling those pits with water or tape can restore the image, because the surface becomes smooth again."
+  },
+  {
+   "id": "c8",
+   "text": "But tomorrow the roughness is the glass itself, not condensation on it. She wipes the windshield with her sleeve, and nothing clears. Condensation would have surrendered to that sleeve. This does not, and in that small failure she understands the day she is actually having."
+  },
+  {
+   "id": "d1",
+   "text": "Chapter three: the drive, at walking pace, with her son as her eyes."
+  },
+  {
+   "id": "d2",
+   "text": "Halfway to the airport the windshield clouds to milk. She can see the daylight. She cannot see the road, the kerb, or the cyclist she knows is somewhere ahead. The glow gives her no distance at all. A white wall could be a metre away or a mile away, and her foot hovers over the brake, unsure."
+  },
+  {
+   "id": "d3",
+   "text": "She pulls over, because a bright wall is not a view, and guessing is not driving."
+  },
+  {
+   "id": "d4",
+   "text": "Then the loophole appears. An open window is a hole, not a pane, and holes still work perfectly. Air was never the obstacle. Air lets light travel straight and true, which is why the open gap in the door is suddenly the best window in the car."
+  },
+  {
+   "id": "d5",
+   "text": "So he rolls his window all the way down, leans out, and starts calling the road like a co-driver: kerb, cyclist, turn, clear. He is good at it, too, clear and calm, the way he must have been in every driving game that ever taught him to read a road."
+  },
+  {
+   "id": "d6",
+   "text": "They crawl. Every junction takes a conversation. Every parked car is a rumour until he confirms it with his own eyes."
+  },
+  {
+   "id": "d7",
+   "text": "Her eyes are fine. His eyes are fine. Nothing went dark, and nobody's vision changed. Only the glass changed its manners. It is worth saying plainly, once: this is not darkness and it is not blindness. The world is lit. It is the pictures that went missing."
+  },
+  {
+   "id": "d8",
+   "text": "And plastic, she notices, stayed clear. The bottle in the door pocket still shows its water line, because plastic is not glass."
+  },
+  {
+   "id": "e1",
+   "text": "Chapter four: everywhere else, the same bargain, glow without picture."
+  },
+  {
+   "id": "e2",
+   "text": "In a greenhouse down the road, the plants are quietly fine. Leaves never needed the picture, only the light, and the light still arrives. If anything, the diffuse glow suits them, spreading the light evenly over every leaf instead of throwing hard shadows across the beds and benches."
+  },
+  {
+   "id": "e3",
+   "text": "An aquarium in a front room becomes moving shadows. The fish are still there, still fed, but their colours have been traded for silhouettes. The child presses a palm to the glass and a shadow drifts toward it, and for a moment the tank is more mysterious than it ever was when it was clear."
+  },
+  {
+   "id": "e4",
+   "text": "Jars in the kitchen glow like small lanterns, and nobody can tell the jam from the pickles without opening the lid."
+  },
+  {
+   "id": "e5",
+   "text": "Lamp bulbs turn into floating orbs. The street at dusk would be lit by a row of soft moons with no filaments inside them."
+  },
+  {
+   "id": "e6",
+   "text": "At the airport, the great glass wall is a sheet of morning. Travellers move through it as shadows, and the departures board is plastic, so it still works. Announcements still work, feet still work, the whole choreography of departure continues inside a building that has become a lantern with people in it."
+  },
+  {
+   "id": "e7",
+   "text": "He holds his boarding pass up to the light. The paper is fine. It is the window behind it that has forgotten how to show him the plane. Somewhere beyond that white sheet is the aircraft that will take him further from home than he has ever been, and he cannot even wave at it."
+  },
+  {
+   "id": "e8",
+   "text": "They make check-in with minutes to spare, walking pace and all, because an open window and a teenage co-driver beat a white wall. The agent stamps and smiles and does not ask why they arrived at walking pace, because today everybody in the building arrived at walking pace."
+  },
+  {
+   "id": "f1",
+   "text": "Chapter five: the meaning, which is that seeing was always two deliveries, not one."
+  },
+  {
+   "id": "f2",
+   "text": "Glass quietly performed both deliveries for so long that we treated them as the same thing, and called the whole trick transparency. We praise glass for being invisible, when the truth is stranger: it is a material that light cannot afford to enter, arranged so smoothly that light cannot trip either."
+  },
+  {
+   "id": "f3",
+   "text": "Take away only the second delivery, and the world does not go dark. It goes bright and blank, which is somehow harder to navigate. Darkness at least tells you to stop. Brightness without picture invites you forward and then refuses to tell you what you are walking into."
+  },
+  {
+   "id": "f4",
+   "text": "That is the honest scope of this thought experiment: one day, scattering only, absorption unchanged, eyes and plastic and open air untouched."
+  },
+  {
+   "id": "f5",
+   "text": "No exact percentage of light is claimed for every pane, because frosted glass varies, and the sources describe the mechanism, not one number for the planet."
+  },
+  {
+   "id": "f6",
+   "text": "At midnight the panes clear. The road comes back first, then the garden, then the plane on the other side of the airport glass. Nothing dramatic announces the change. The world simply resumes, the way a held breath is released when nobody is counting anymore."
+  },
+  {
+   "id": "f7",
+   "text": "He flies solo. She drives home alone, looking through glass that once again shows her everything, and notices it for the first time in years. Every window on the drive home is doing its two quiet jobs, and she thanks them the way you thank a bridge you have crossed a thousand times."
+  },
+  {
+   "id": "f8",
+   "text": "Every window in your home goes frosted at midnight tonight and clears tomorrow night. What is the first view you would miss? Tell us."
   }
  ]
 }
