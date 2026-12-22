@@ -1,192 +1,32 @@
 {
  "clips": [
   {
-   "id": "a1",
-   "text": "A foil shelter can reflect ninety-five percent of radiant heat, if you deploy it in twenty seconds."
+   "id": "s1",
+   "text": "Twenty seconds. Ninety-five percent reflected. Hold it down."
   },
   {
-   "id": "a2",
-   "text": "Your escape route is cut off. Your crew partner shouts the call, and running stops being the safest answer."
+   "id": "s2",
+   "text": "Escape is cut off, the safety zone is too far, and your crew partner deploys a second shelter beside you."
   },
   {
-   "id": "a3",
-   "text": "Two heat paths decide everything: radiant heat the foil reflects, and flame contact it cannot. One path can be mirrored away. The other has to be kept off the foil by ground, distance, and hands."
+   "id": "s3",
+   "text": "Foil reflects about ninety-five percent of radiant heat reaching it, trapping cooler air near the ground."
   },
   {
-   "id": "a4",
-   "text": "This is professional wildland firefighting, with training, protective clothing, and issued equipment. It is not a house defence story. The people inside these shelters are trained crews, and that training is part of the equipment long before smoke arrives."
+   "id": "s4",
+   "text": "But direct flame and hot gases are absorbed, not reflected, and that weakness can defeat the shelter."
   },
   {
-   "id": "a5",
-   "text": "A fire shelter is a last resort, never a plan. The highest priority is avoiding entrapment in the first place. Avoidance sounds anticlimactic until the alternative is lying under foil while a front decides how long it stays."
+   "id": "s5",
+   "text": "Around five hundred degrees, adhesive begins to break down and foil can tear."
   },
   {
-   "id": "a6",
-   "text": "And plainly: this explains the physics of issued equipment. It is not firefighter training and not public shelter advice. For anyone watching from home, evacuation guidance from local authorities remains the instruction that matters."
+   "id": "s6",
+   "text": "Deploy early, lie flat, hold the edges down, trap ground air, and stay inside until it cools."
   },
   {
-   "id": "a7",
-   "text": "The National Wildfire Coordinating Group describes protection as reflecting radiant heat and trapping breathable air. Two jobs, one thin silver shell. Reflect and trap. If either job fails, the other cannot fully compensate, which is why the details matter."
-  },
-  {
-   "id": "b1",
-   "text": "Chapter one: fire shelter deployment. The flame front is coming, and the safety zone is suddenly too far away. Smoke removes landmarks first. Then heat removes options, until a folded silver case becomes the remaining geography."
-  },
-  {
-   "id": "b2",
-   "text": "Your partner is beside you, not a voice on a radio. That matters, because deployment is timed in seconds, not minutes. A partner also confirms the decision. Two people stopping together is training overcoming the loneliness of panic."
-  },
-  {
-   "id": "b3",
-   "text": "Trained deployment takes about fifteen to twenty seconds. Clear what time allows, shake it open, get flat inside, hold it down. Fifteen to twenty seconds is a practice standard, not a promise. Terrain, turbulence, packs, and injury can stretch it."
-  },
-  {
-   "id": "b4",
-   "text": "When time permits, training clears about four by eight feet to mineral soil. Bare ground gives flame less fuel at the edges. Four by eight feet is small enough to clear quickly and large enough to matter when embers start landing."
-  },
-  {
-   "id": "b5",
-   "text": "Deploy earlier rather than later. Waiting until heat drives the decision makes handling harder and burns more likely. Early deployment feels premature right up until late deployment becomes impossible to do cleanly."
-  },
-  {
-   "id": "b6",
-   "text": "Inside, you lie flat and hold the shelter down. Fire can generate winds of fifty miles an hour or more. Wind is not weather here. It is fire making its own pressure, trying to peel the shell off the person inside."
-  },
-  {
-   "id": "b7",
-   "text": "Your partner becomes a second silver mound nearby. You cannot help each other now, except by staying inside your own shelter. Side by side is not together inside. Each shelter is a single-person shell, and each airway depends on its own trapped air."
-  },
-  {
-   "id": "b8",
-   "text": "The tempting move is to run through smoke toward a maybe. The shelter asks for the opposite: stop, flatten, and let heat pass over. Running feels active and brave. Under a flame front, movement can simply carry the airway into hotter gases."
-  },
-  {
-   "id": "c1",
-   "text": "Chapter two: radiant heat reflection. The first heat path travels in straight lines, like light from a furnace. Think of standing near a campfire with your face turned toward it. That arriving warmth is the path foil can refuse."
-  },
-  {
-   "id": "c2",
-   "text": "Radiant heat does not need air to carry it. It crosses space and becomes heat when it strikes a cooler surface. That straight-line behaviour is why a mirror can help. Radiation can be turned away before it becomes material heat."
-  },
-  {
-   "id": "c3",
-   "text": "The outer layer is aluminium foil bonded to woven silica cloth. That bright skin is the mirror in this story. Silica cloth gives the foil a woven backbone. Without it, a mirror would be too fragile for wind and handling."
-  },
-  {
-   "id": "c4",
-   "text": "The foil reflects about ninety-five percent of radiant heat reaching it. Only about five percent is absorbed into the material. Ninety-five to five is the ratio to remember. It is powerful, and it is narrower than the headline suggests."
-  },
-  {
-   "id": "c5",
-   "text": "Because so little is absorbed, material temperature rises slowly under radiant exposure. Slowly is the whole bargain. Slow heating buys minutes. Minutes are the currency a burnover spends, and the shelter is built to save them."
-  },
-  {
-   "id": "c6",
-   "text": "Silica cloth slows what heat remains on its way inward. Reflection first, insulation second, trapped air third. Each layer has a modest job. Together they turn an instant burnover into a slower thermal negotiation."
-  },
-  {
-   "id": "c7",
-   "text": "An inner foil layer laminated to fibreglass stops heat reradiating onto the person inside. It also shields against gases from heated outer layers. Reradiation is heat the shelter itself would otherwise send inward. The inner foil turns that second arrival away too."
-  },
-  {
-   "id": "c8",
-   "text": "That is the ninety-five percent headline, with its boundary attached. It describes radiant heat reaching foil, not every kind of fire heat. Every strong claim needs its boundary. This boundary is the difference between physics and a sales pitch."
-  },
-  {
-   "id": "d1",
-   "text": "Chapter three: M-2002 fire shelter. The second heat path arrives as flame contact and hot gases. This is where the story stops being about mirrors. Flame contact turns a reflective shell into an absorbing material."
-  },
-  {
-   "id": "d2",
-   "text": "Convective heat is easily absorbed by shelter material. Unlike reflected radiation, it raises material temperature rapidly. Hot gases do not bounce politely. They press, soak, and carry heat into every layer they touch."
-  },
-  {
-   "id": "d3",
-   "text": "Around five hundred degrees Fahrenheit, about two hundred sixty Celsius, the bonding adhesive begins to break down. Five hundred degrees is not a safe rating. It is where the bonding that keeps the mirror intact begins to fail."
-  },
-  {
-   "id": "d4",
-   "text": "Layers can separate, and turbulent wind can tear foil. Reflection falls sharply when the mirror comes apart. Once foil tears, reflection is not merely reduced. Hot gases gain new routes to layers never meant to face them directly."
-  },
-  {
-   "id": "d5",
-   "text": "That is why site choice matters so much. Heavy fuels, draws, chutes, and chimneys can funnel flame onto the shelter. Terrain can aim fire like a chimney aims smoke. A few feet of site choice can change the heat path completely."
-  },
-  {
-   "id": "d6",
-   "text": "Cleared mineral soil is not comfort. It is distance between the foil and sustained flame contact. Mineral soil will not burn under the edges. That plain patch of dirt is part of the engineering."
-  },
-  {
-   "id": "d7",
-   "text": "Holding edges down matters for the same reason. A lifted edge invites hot gases under the shell. Edges are where the bargain is enforced. Hands, boots, and body weight become part of the shelter structure."
-  },
-  {
-   "id": "d8",
-   "text": "The shelter is not fireproof. Sustained flame contact can defeat it, however bright the foil looked at deployment. Not fireproof is not a disclaimer at the end. It is the central fact that shapes deployment, site, and timing."
-  },
-  {
-   "id": "e1",
-   "text": "Chapter four: fire shelter trapped air. Inside the silver mound, the second job is protecting the airway. The airway is small, wet, and irreplaceable. Protecting it is why lying flat matters more than watching the front."
-  },
-  {
-   "id": "e2",
-   "text": "Keep nose and mouth close to the ground. The cooler, cleaner air trapped there is the air you can breathe. Ground air is not fresh air from a meadow. It is simply the least heated air available inside the shell."
-  },
-  {
-   "id": "e3",
-   "text": "United States Forest Service guidance stresses airway heat. In entrapments, damaged airways are the primary fatal mechanism, not only external burns. External burns are visible and terrible. Airway injury can be fatal with far less warning, which is why ground air is sacred."
-  },
-  {
-   "id": "e4",
-   "text": "There is no fixed safe exit time. Recorded deployments have lasted from ten minutes to longer than ninety minutes. Ten to ninety minutes is a record range, not a safe duration. No individual deployment inherits a guarantee from it."
-  },
-  {
-   "id": "e5",
-   "text": "Leaving early can trade trapped air for the hottest gases outside. Staying put is part of the protection. The urge to peek or run can arrive before the front has finished. Training exists for exactly that urge."
-  },
-  {
-   "id": "e6",
-   "text": "Do not leave until the flame front has passed and temperatures have cooled significantly, or a supervisor says it is safe. Cooled significantly is a judgement, not a timer. Supervisors and conditions decide, because fronts do not read clocks."
-  },
-  {
-   "id": "e7",
-   "text": "Your partner shelter is still there, a few feet away. The wait is shared, even though each shell protects one person. A partner nearby cannot share air through foil. Their presence still anchors the decision to remain deployed."
-  },
-  {
-   "id": "e8",
-   "text": "Minutes inside foil feel endless because every sense reports danger. The physics asks for patience the body does not want to give. Heat, noise, and darkness compress judgement. The procedure is simple because complexity would not survive inside."
-  },
-  {
-   "id": "f1",
-   "text": "Chapter five: fire shelter last resort. Twenty seconds to deploy, ninety-five percent reflected, and one weakness that decides the rest. Deployment speed gets the shell open. Heat paths decide whether opening it was enough."
-  },
-  {
-   "id": "f2",
-   "text": "The shelter wins by splitting heat. Radiation bounces away, layers slow the remainder, and ground air stays breathable. Reflection, insulation, and trapped air work as a chain. The chain is only as strong as its hottest link."
-  },
-  {
-   "id": "f3",
-   "text": "It loses when flame sits on it, gases force under edges, or the site funnels the front across the foil. Failure modes are not mysterious. They are flame, gas, terrain, edges, and time pushing the same weak points."
-  },
-  {
-   "id": "f4",
-   "text": "That is why escape routes and safety zones come first. A shelter improves chances in some entrapments and guarantees nothing. A last resort that works sometimes is still a last resort. Planning to need it would be planning to fail."
-  },
-  {
-   "id": "f5",
-   "text": "For the public, the guidance is different and plain: leave early and follow local warnings. Never improvise a shelter. Professional equipment in trained hands is not a household strategy. Distance and early leaving protect the public."
-  },
-  {
-   "id": "f6",
-   "text": "Ninety-five percent reflected. Five percent absorbed. Around five hundred degrees, adhesive begins to fail. Those three numbers carry the mechanism. Three numbers, one mechanism, and one boundary: radiant heat reflected, flame contact absorbed, adhesive eventually undone."
-  },
-  {
-   "id": "f7",
-   "text": "So lying flat inside foil is not surrender. When escape is gone, it is how a firefighter refuses both heat paths at once. Refusing both paths means reflecting one and denying the other contact. That is the whole design in one sentence."
-  },
-  {
-   "id": "f8",
-   "text": "The flame front is coming and your shelter takes twenty seconds to deploy. What would make you stop running and get inside? Tell us. There is no prize for the bravest answer, only the moment where training would overrule the instinct to run."
+   "id": "s7",
+   "text": "Flame front coming, twenty seconds to deploy. Stop running, or keep going? Tell us."
   }
  ]
 }
