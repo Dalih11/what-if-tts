@@ -1,1 +1,46 @@
-{"clips":[{"id":"s1","image":"Consistent adult couple lake dock, vertical swimmer head shoulders calm teal water beside white hull one arm raised frozen, partner red jacket dock reaching red breaker, gradient rings, lake teal white hull dock brown red palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers","overlay":"ARMS WON'T MOVE","text":"Ten milliamps froze his arms beside the boat."},{"id":"s2","image":"Consistent adult couple lake dock, vertical boat slip timber dock white hull shore-power cable pedestal calm teal water rings, lake teal white hull dock brown red palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers","overlay":"INVISIBLE LEAK","text":"He slipped into a freshwater dock slip, shore power leaking invisibly."},{"id":"s3","image":"Consistent adult couple lake dock, vertical diagram gradient rings converging through swimmer silhouette beside hull, lake teal white hull dock brown red palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers","overlay":"BODY = SHORTCUT","text":"Fresh water conducts badly, so his body became the shortcut."},{"id":"s4","image":"Consistent adult couple lake dock, vertical abstract gradient bands bridging swimmer silhouette measurement ticks no numerals, lake teal white hull dock brown red palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers","overlay":"2 VOLTS PER FOOT","text":"Two volts per foot across a swimmer can be enough to kill."},{"id":"s5","image":"Consistent adult couple lake dock, vertical metal swim ladder foreground swimmer hand stopping short rings, lake teal white hull dock brown red palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers","overlay":"DON'T GRAB METAL","text":"The ladder looked like rescue, but grabbing metal could deepen the dose."},{"id":"s6","image":"Consistent adult couple lake dock, vertical woman red jacket pulling red breaker lever pedestal boat swimmer behind, lake teal white hull dock brown red palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers","overlay":"KILL THE POWER","text":"Kill the power from dry land first. Never jump in after them."},{"id":"s7","image":"Consistent adult couple lake dock, vertical partner between dock edge and red breaker box swimmer frozen beside hull, lake teal white hull dock brown red palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers","overlay":"JUMP OR BREAKER?","text":"Jump in, or breaker first? Tell us your premise below."}]}
+{
+ "clips": [
+  {
+   "id": "s1",
+   "image": "Consistent adult couple lake dock, vertical swimmer head shoulders calm teal water beside white hull one arm raised frozen, partner red jacket dock reaching red breaker, gradient rings, lake teal white hull dock brown red palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers",
+   "overlay": "ARMS WON'T MOVE",
+   "text": "Ten milliamps froze his arms beside the boat."
+  },
+  {
+   "id": "s2",
+   "image": "Consistent adult couple lake dock, vertical boat slip timber dock white hull shore-power cable pedestal calm teal water rings, lake teal white hull dock brown red palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers",
+   "overlay": "INVISIBLE LEAK",
+   "text": "He slipped into a freshwater dock slip, shore power leaking invisibly from the moored boat beside him."
+  },
+  {
+   "id": "s3",
+   "image": "Consistent adult couple lake dock, vertical diagram gradient rings converging through swimmer silhouette beside hull, lake teal white hull dock brown red palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers",
+   "overlay": "BODY = SHORTCUT",
+   "text": "Fresh water conducts badly, so his body became the easiest shortcut home for the current."
+  },
+  {
+   "id": "s4",
+   "image": "Consistent adult couple lake dock, vertical abstract gradient bands bridging swimmer silhouette measurement ticks no numerals, lake teal white hull dock brown red palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers",
+   "overlay": "2 VOLTS PER FOOT",
+   "text": "Two volts per foot across a swimmer can be enough to kill."
+  },
+  {
+   "id": "s5",
+   "image": "Consistent adult couple lake dock, vertical metal swim ladder foreground swimmer hand stopping short rings, lake teal white hull dock brown red palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers",
+   "overlay": "DON'T GRAB METAL",
+   "text": "The ladder looked like rescue, but grabbing energised metal could deepen the dose instead."
+  },
+  {
+   "id": "s6",
+   "image": "Consistent adult couple lake dock, vertical woman red jacket pulling red breaker lever pedestal boat swimmer behind, lake teal white hull dock brown red palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers",
+   "overlay": "KILL THE POWER",
+   "text": "Kill the power from dry land first, and call for help. Never jump in after them."
+  },
+  {
+   "id": "s7",
+   "image": "Consistent adult couple lake dock, vertical partner between dock edge and red breaker box swimmer frozen beside hull, lake teal white hull dock brown red palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers",
+   "overlay": "JUMP OR BREAKER?",
+   "text": "Jump in, or breaker first? Tell us your premise below."
+  }
+ ]
+}
