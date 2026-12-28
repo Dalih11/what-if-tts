@@ -1,1 +1,192 @@
-{"clips":[{"id":"s1","image":"Consistent adult Neolithic miner and partner, vertical bright chalk cross-section with many shaft hollows on heath above and low three-foot galleries below, chalk white jet-black flint antler tan heath green palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers","overlay":"shafts: 433, galleries: 3 ft","text":"Four hundred thirty-three shafts. Galleries three feet high."},{"id":"s2","image":"Consistent adult Neolithic miner and partner, vertical close view of cracked grey surface flint nodule snapping in hands over heath soil, chalk white jet-black flint antler tan heath green palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers","overlay":"surface flint: brittle","text":"Surface flint was frost-shattered and brittle, snapping when an axe needed to hold its edge."},{"id":"s3","image":"Consistent adult Neolithic miner and partner, vertical deep bright chalk shaft with platforms ladders and basket rope, miner descending with antler pick, chalk white jet-black flint antler tan heath green palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers","overlay":"down: 12 metres","text":"Miners sank chalk shafts twelve metres down, past weaker seams, using antler picks."},{"id":"s4","image":"Consistent adult Neolithic miner and partner, vertical miner crawling in low chalk gallery prising glossy black floorstone with antler pick, chalk white jet-black flint antler tan heath green palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers","overlay":"floorstone: glossy black","text":"At the bottom, glossy black floorstone waited in galleries only about three feet high."},{"id":"s5","image":"Consistent adult Neolithic miner and partner, vertical chalk pillars between low galleries linking two shafts with daylight entering both, chalk white jet-black flint antler tan heath green palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers","overlay":"pillars + linked shafts","text":"They left chalk pillars standing and linked neighbouring shafts for light and escape routes."},{"id":"s6","image":"Consistent adult Neolithic miner and partner, vertical backfilled chalk shaft and galleries beneath calm heath, partner tipping final basket of spoil, chalk white jet-black flint antler tan heath green palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers","overlay":"backfill: locked stable","text":"Pillars carried the roof, then backfill locked each worked shaft stable. That system kept miners alive."},{"id":"s7","image":"Consistent adult Neolithic miner and partner, vertical miner at mouth of three-foot chalk gallery holding antler pick, partner with basket at shaft top, chalk white jet-black flint antler tan heath green palette, cinematic documentary illustration, vertical 9:16, no text, no readable writing, no letters, no numbers","overlay":"crawl in, or stay up?","text":"Would you crawl in? Share your premise for the next descent below."}]}
+{
+ "clips": [
+  {
+   "id": "a1",
+   "text": "The teeth that can throw this board at you are not the teeth cutting it. They are at the back, rising toward you, and the board can leave approaching one hundred miles per hour."
+  },
+  {
+   "id": "a2",
+   "text": "Picture the blade from the side. Front edge down, bottom sweeping back, rear edge up. One circle, two directions. The back half is a launcher waiting for wood to touch it."
+  },
+  {
+   "id": "a3",
+   "text": "We follow one tooth around the arc. Front teeth, rim speed, closing kerf, rear teeth, launch, then the thin fin that stops it. Every quarter turn explains the next."
+  },
+  {
+   "id": "a4",
+   "text": "Our couple are composite-honest staging, adults illustrating a documented mechanism, with no invented names or accident presented as record. One feeds the board. The partner waits at the outfeed end."
+  },
+  {
+   "id": "a5",
+   "text": "This is not a forklift tipping, not hydraulic injection, and not a chainsaw. It is stored rotation meeting a closing cut. Different machine, different physics, same lesson about respecting energy."
+  },
+  {
+   "id": "a6",
+   "text": "The forbidden moves matter as much as the place. Never pull a board backward through a spinning blade. Never stand in its line. Rules, not reflexes, keep this couple safe."
+  },
+  {
+   "id": "a7",
+   "text": "A rip cut splits a board along its length. The slot behind the blade is the kerf. While that slot stays open, the saw only cuts. When it closes, everything changes."
+  },
+  {
+   "id": "b1",
+   "text": "Chapter one measures the rim. A common ten-inch blade turning about three thousand six hundred revolutions per minute. Its edge is travelling far faster than the board ever will."
+  },
+  {
+   "id": "b2",
+   "text": "Do the arithmetic openly. Pi times ten inches times three thousand six hundred turns each minute gives a rim speed of about one hundred seven miles per hour. That is the ceiling."
+  },
+  {
+   "id": "b3",
+   "text": "Nothing the blade throws can leave faster than its own rim. A real board leaves below that ceiling, approaching one hundred miles per hour in the worst engagement. Approaching is the honest word."
+  },
+  {
+   "id": "b4",
+   "text": "At four thousand revolutions per minute, the same arithmetic gives about one hundred nineteen miles per hour at the rim. Faster saw, higher ceiling. The board borrows speed it never earned."
+  },
+  {
+   "id": "b5",
+   "text": "Human reaction takes roughly a quarter of a second, about two hundred fifty milliseconds, as an order of magnitude. A launched board crosses the workshop in a fraction of that."
+  },
+  {
+   "id": "b6",
+   "text": "So ducking is not a plan. By the time eyes report danger, the board has already arrived or missed. Prevention must happen before the rear teeth ever bite."
+  },
+  {
+   "id": "b7",
+   "text": "Front teeth travel down into the table, pressing stock downward as they cut. That downward motion is why a normal rip feels controlled. The blade seems to hold the board for you."
+  },
+  {
+   "id": "b8",
+   "text": "But the same rotation means the rear teeth travel up and toward the operator. The helpful front and the dangerous back are one piece of steel. You cannot keep only the good half."
+  },
+  {
+   "id": "c1",
+   "text": "Chapter two watches the kerf. Wood carries internal stress from growth and drying. As the cut releases it, the two halves can pinch inward behind the blade."
+  },
+  {
+   "id": "c2",
+   "text": "A closing kerf grips the blade plate. Friction climbs, the board slows, and the operator feels resistance through the push stick. That resistance is information, not a challenge."
+  },
+  {
+   "id": "c3",
+   "text": "Twisting does the same damage another way. If the board rotates off the fence, its side meets the rising rear teeth. Alignment lost for an instant becomes lift."
+  },
+  {
+   "id": "c4",
+   "text": "Wait. The cut was going fine, the front teeth were pressing down, so how does the board suddenly climb? Because contact moves from the cutting front to the rising back."
+  },
+  {
+   "id": "c5",
+   "text": "Lifting onto the rear teeth is the first act. The teeth do not push the board straight back immediately. They raise it, breaking its grip on the table."
+  },
+  {
+   "id": "c6",
+   "text": "Once lifted, the board rides the arc. Each tooth hands it upward and backward, faster than hands can follow. The saw has stopped cutting and started throwing."
+  },
+  {
+   "id": "c7",
+   "text": "The partner at the outfeed end must not pull the board through. Pulling twists it into the rear arc and puts a second person in the story. Support, never haul."
+  },
+  {
+   "id": "c8",
+   "text": "Offcuts obey the same physics. A small piece trapped between blade and fence can be caught and fired. Size is no protection when rim speed supplies the energy."
+  },
+  {
+   "id": "d1",
+   "text": "Chapter three is the launch. Rear teeth catch the top of the board, lift it clear, and throw it back toward the operator side. Approaching one hundred miles per hour."
+  },
+  {
+   "id": "d2",
+   "text": "Speed depends on blade size, revolutions, board mass and how it engages. That is why the rim is a ceiling, never a promise for every kickback. Physics sets limits, not slogans."
+  },
+  {
+   "id": "d3",
+   "text": "United States estimates often cite roughly thirty thousand emergency-room table-saw injuries a year, with kickback among the causes. That is an estimate for all causes, not a kickback-only count."
+  },
+  {
+   "id": "d4",
+   "text": "Standing out of the line of the blade turns a launch into a near miss instead of an impact. Position is a safety device you wear with your feet."
+  },
+  {
+   "id": "d5",
+   "text": "Push sticks and push blocks keep hands away while feeding the last inches. The tool you can afford to lose replaces fingers near the arc. Distance is deliberate."
+  },
+  {
+   "id": "d6",
+   "text": "Guards and anti-kickback pawls, where fitted, belong on the saw. Never remove or defeat them for a cleaner view. This video shows the opposite of that temptation."
+  },
+  {
+   "id": "d7",
+   "text": "If resistance rises or the kerf visibly closes, the routine is to stop feeding and switch off, following the manufacturer manual. Forcing the board only feeds the rear teeth."
+  },
+  {
+   "id": "d8",
+   "text": "So the launcher has three ingredients: a closing kerf, rising rear teeth, and a board free to lift. Remove any one ingredient and the launch cannot start."
+  },
+  {
+   "id": "e1",
+   "text": "Chapter four meets the fin. A riving knife is a curved steel plate standing directly behind the blade, inside the kerf. It looks minor. It changes everything."
+  },
+  {
+   "id": "e2",
+   "text": "Its thickness sits between the blade plate and the kerf width. As the cut opens, the knife holds the two halves apart. The kerf cannot close onto the blade."
+  },
+  {
+   "id": "e3",
+   "text": "Unlike a fixed splitter, a riving knife rises, lowers and tilts with the blade. It stays close behind the arc at every setting. Proximity is the point."
+  },
+  {
+   "id": "e4",
+   "text": "With the kerf held open, the board cannot drift sideways onto the rear teeth. The rising arc keeps spinning, but nothing is fed into it. Starved teeth cannot throw."
+  },
+  {
+   "id": "e5",
+   "text": "The fence guides, the guard covers, the pawls resist backward travel, and the knife prevents the pinch. Each device answers a different quarter of the arc."
+  },
+  {
+   "id": "e6",
+   "text": "This is education, not a substitute for the saw manufacturer manual or hands-on training. Setup differs by model. The manual for your exact saw outranks any video, including this one."
+  },
+  {
+   "id": "e7",
+   "text": "Kickback prevention is therefore boring by design. Knife in place, guard on, body offset, push stick ready, partner supporting without pulling. Boring routines beat heroic reflexes every time."
+  },
+  {
+   "id": "e8",
+   "text": "But if the fin is so simple, why does kickback still happen? Because devices get removed, kerfs still close on offcuts, and one twisted board needs only an instant."
+  },
+  {
+   "id": "f1",
+   "text": "Chapter five returns to the couple. The board feeds, the kerf stays open on the knife, and the partner supports the outfeed end without pulling. Nothing dramatic happens. That is success."
+  },
+  {
+   "id": "f2",
+   "text": "Read the numbers together. Ten-inch blade. About three thousand six hundred revolutions. Rim near one hundred seven miles per hour. Reaction about a quarter second. The gap explains everything."
+  },
+  {
+   "id": "f3",
+   "text": "Front teeth cut down and hold the board. Rear teeth rise and can lift, then throw. One rotation, opposite promises. The back of the blade was never your friend."
+  },
+  {
+   "id": "f4",
+   "text": "Your board starts to lift at the back of the blade. Do you hold it down, let go, or kill the power first? Tell us. Choose before the arc decides."
+  },
+  {
+   "id": "f5",
+   "text": "The safest answer is built before the cut: knife fitted, guard on, body out of line, and a routine from the manual. Mid-launch, there is no clever move left."
+  },
+  {
+   "id": "f6",
+   "text": "Approaching one hundred miles per hour is a ceiling from arithmetic, not a speed every board reaches. Honest limits make the warning stronger, not weaker. The rim still outruns reflexes."
+  },
+  {
+   "id": "f7",
+   "text": "A thin fin of steel, standing in a slot a few millimetres wide, is what keeps a cutter from becoming a launcher. Prevention is smaller than the danger it cancels."
+  },
+  {
+   "id": "f8",
+   "text": "The teeth that cut were never the threat. Respect the back of the blade, and the board stays a board."
+  }
+ ]
+}
